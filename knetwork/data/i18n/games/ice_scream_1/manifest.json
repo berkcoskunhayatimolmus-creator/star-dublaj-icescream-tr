@@ -1,0 +1,66 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-14T13:08:34.967Z",
+  "languages": {
+    "de": {
+      "hash": "228c21db",
+      "size": 8064,
+      "files": 1,
+      "updated_at": "2026-12-11T17:44:02.749Z"
+    },
+    "en": {
+      "hash": "b6fe196c",
+      "size": 8134,
+      "files": 1,
+      "updated_at": "2026-12-11T17:44:02.750Z"
+    },
+    "es": {
+      "hash": "b69cd81d",
+      "size": 8079,
+      "files": 1,
+      "updated_at": "2026-12-11T17:44:02.751Z"
+    },
+    "fr": {
+      "hash": "aefa1f09",
+      "size": 8197,
+      "files": 1,
+      "updated_at": "2026-12-11T17:44:02.753Z"
+    },
+    "it": {
+      "hash": "b8ed5336",
+      "size": 7983,
+      "files": 1,
+      "updated_at": "2026-12-11T17:44:02.754Z"
+    },
+    "ja": {
+      "hash": "da151bd6",
+      "size": 5152,
+      "files": 1,
+      "updated_at": "2026-12-11T17:44:02.755Z"
+    },
+    "ko": {
+      "hash": "0492f9af",
+      "size": 5295,
+      "files": 1,
+      "updated_at": "2026-12-11T17:44:02.756Z"
+    },
+    "pt": {
+      "hash": "5841a0cb",
+      "size": 7747,
+      "files": 1,
+      "updated_at": "2026-12-11T17:44:02.757Z"
+    },
+    "ru": {
+      "hash": "5af5c62e",
+      "size": 7761,
+      "files": 1,
+      "updated_at": "2026-12-14T13:08:34.967Z"
+    },
+    "zh": {
+      "hash": "ed93887f",
+      "size": 5436,
+      "files": 1,
+      "updated_at": "2026-12-11T17:44:02.760Z"
+    }
+  }
+}
