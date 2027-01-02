@@ -1,0 +1,1601 @@
+{
+  "tiers": [
+    {
+      "id": 4,
+      "level": 0,
+      "name_key": "subscription:tiers.free.name",
+      "description_key": "subscription:tiers.free.description",
+      "benefits_keys": [
+        "subscription:benefits.basicAchievements",
+        "subscription:benefits.basicProfile",
+        "subscription:benefits.basicAvatars",
+        "subscription:benefits.freeTournaments"
+      ],
+      "limitations_keys": [
+        "Sin acceso a contenido premium",
+        "Sin avatares o bordes exclusivos",
+        "Sin bonificaciones mensuales",
+        "Sin descuentos especiales"
+      ],
+      "icon": null,
+      "color": null
+    },
+    {
+      "id": 2,
+      "level": 1,
+      "name_key": "subscription:tiers.premium.name",
+      "description_key": "subscription:tiers.premium.description",
+      "benefits_keys": [
+        "subscription:benefits.allAchievements",
+        "subscription:benefits.premiumStories",
+        "subscription:benefits.exclusiveItems",
+        "subscription:benefits.betterRewards",
+        "subscription:benefits.noAds"
+      ],
+      "limitations_keys": [
+        "Sin acceso a contenido de nivel VIP",
+        "Sin participaci??n anticipada en eventos",
+        "Sin coleccionables exclusivos"
+      ],
+      "icon": "/knetwork/store_items/subscriptions/KN_UI_Premium_Premium.jpg",
+      "color": null,
+      "monthly_gifts": [
+        {
+          "month_slot": "2027-01",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "376",
+              "item_name_key": "store:KN_Text_PremiumDiscord",
+              "item_description_key": "subscription:perk.discord",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Discord.jpg?v=1786795212098",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Discord_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Discord.jpg?v=1786795212098",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 250,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "1020",
+              "item_name_key": "store:item.premiumAvatarJan2027.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar_sub_ene27.png",
+              "item_image_url_plain": "store_items/avatars/avatar_sub_ene27.png",
+              "item_image_url_card": "store_items/avatars/avatar_sub_ene27.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "1021",
+              "item_name_key": "store:item.premiumFrameJan2027.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/frame_sub_jan27.png",
+              "item_image_url_plain": "store_items/frames/frame_sub_jan27.png",
+              "item_image_url_card": "store_items/frames/frame_sub_jan27.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 10
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 10
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 10
+            },
+            {
+              "type": "item",
+              "item_id": "356",
+              "item_name_key": "store:consumable.speed.name",
+              "item_description_key": "subscription:perk.consumable_speed_boost",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_Sneakers.jpg",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_Sneakers_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_Sneakers.jpg",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 10
+            },
+            {
+              "type": "item",
+              "item_id": "357",
+              "item_name_key": "store:consumable.box.name",
+              "item_description_key": "subscription:perk.consumable_hide_box",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_Hideout.jpg",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_Hideout_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_Hideout.jpg",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-02",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-03",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-04",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-05",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-06",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-07",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-08",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-09",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-10",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-11",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "month_slot": "2027-12",
+          "title_key": null,
+          "rewards": [
+            {
+              "type": "item",
+              "item_id": "245",
+              "item_name_key": "stories:KN_Text_PremiumNoAds",
+              "item_description_key": "subscription:perk.no_ads",
+              "item_image_url": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_plain": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_image_url_card": "knetwork/store_items/iaps/KN_UI_NoAds_Permanent.png?v=1787230581330",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "258",
+              "item_name_key": "store:item.premiumFrameMay2026.name",
+              "item_description_key": "subscription:perk.border",
+              "item_image_url": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_plain": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_image_url_card": "store_items/frames/MARCO_SUB_JAIL.png",
+              "item_type": "border",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "244",
+              "item_name_key": "store:KN_Text_PremiumDoubleResources",
+              "item_description_key": "subscription:perk.resources_x2",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_NoBG_claro.png?v=1795721248210",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_ResourcesX2_claro.jpg?v=1795721248210",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "246",
+              "item_name_key": "store:KN_Text_PremiumFreeBoosters",
+              "item_description_key": "subscription:perk.consumable",
+              "item_image_url": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_image_url_plain": "knetwork/store_items/consumables/KN_UI_Premium_Boosters_NoBG.png?v=1786968459808",
+              "item_image_url_card": "knetwork/store_items/consumables/KN_UI_Premium_Boosters.jpg?v=1777312084086",
+              "item_type": "durable",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "currency",
+              "currency_code": "HC",
+              "amount": 100,
+              "item_description_key": "subscription:perk.hc",
+              "currency_icon_url": "knetwork/icons/KN_HC_claro.png?v=1795721042976",
+              "currency_icon_url_plain": "knetwork/store_items/consumables/KN_UI_Booster_HorrorPoints_NoBG_claro.png?v=1795721248210"
+            },
+            {
+              "type": "item",
+              "item_id": "255",
+              "item_name_key": "store:item.premiumAvatarMay2026.name",
+              "item_description_key": "subscription:perk.avatar",
+              "item_image_url": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_plain": "store_items/avatars/avatar SUB_J.png",
+              "item_image_url_card": "store_items/avatars/avatar SUB_J.png",
+              "item_type": "avatar",
+              "rarity": "premium",
+              "quantity": 1
+            },
+            {
+              "type": "item",
+              "item_id": "229",
+              "item_name_key": "store:consumable.weapon.name",
+              "item_description_key": "subscription:perk.consumable_weapon_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_WeaponReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_WeaponReload.png?v=1776687075557",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "231",
+              "item_name_key": "store:consumable.guide.name",
+              "item_description_key": "subscription:perk.consumable_guide_arrow",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_GuideArrow_v2_NoBG.png?v=1795777286249",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_GuideArrow_v2.png?v=1795777286249",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            },
+            {
+              "type": "item",
+              "item_id": "230",
+              "item_name_key": "store:consumable.trap.name",
+              "item_description_key": "subscription:perk.consumable_trap_reload",
+              "item_image_url": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_image_url_plain": "store_items/consumables/KN_UI_Booster_TrapReload_NoBG.png?v=1786968459808",
+              "item_image_url_card": "store_items/consumables/KN_UI_Booster_TrapReload.png?v=1776687075567",
+              "item_type": "consumable",
+              "rarity": null,
+              "quantity": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": 3,
+      "tier_id": 2,
+      "plan_interval": "annual",
+      "trial_duration_days": 7,
+      "bonus_days": 0
+    },
+    {
+      "id": 1,
+      "tier_id": 2,
+      "plan_interval": "monthly",
+      "trial_duration_days": 7,
+      "bonus_days": 0
+    }
+  ],
+  "products": [
+    {
+      "package_name": "com.kalipsogames.psychopathhunt",
+      "platform": "android",
+      "plan_id": 1,
+      "product_id": "com.mrmeat.basic:player-basic-monthly"
+    },
+    {
+      "package_name": "com.kalipsogames.psychopathhunt",
+      "platform": "android",
+      "plan_id": 3,
+      "product_id": "com.mrmeat.basic:player-basic-yearly"
+    },
+    {
+      "package_name": "com.keplerians.evilnun",
+      "platform": "android",
+      "plan_id": 1,
+      "product_id": "com.evilnun.basic:player-basic-monthly"
+    },
+    {
+      "package_name": "com.keplerians.evilnun",
+      "platform": "android",
+      "plan_id": 3,
+      "product_id": "com.evilnun.basic:player-basic-yearly"
+    },
+    {
+      "package_name": "com.keplerians.icescream",
+      "platform": "android",
+      "plan_id": 1,
+      "product_id": "com.icescream.basic:player-basic-monthly"
+    },
+    {
+      "package_name": "com.keplerians.icescream",
+      "platform": "android",
+      "plan_id": 3,
+      "product_id": "com.icescream.basic:player-basic-yearly"
+    },
+    {
+      "package_name": "com.keplerians.icescream",
+      "platform": "ios",
+      "plan_id": 1,
+      "product_id": "com.icescream.basic"
+    },
+    {
+      "package_name": "com.keplerians.icescream",
+      "platform": "ios",
+      "plan_id": 3,
+      "product_id": "com.icescream.basic_yearly"
+    },
+    {
+      "package_name": "com.keplerians.icescream3",
+      "platform": "android",
+      "plan_id": 1,
+      "product_id": "com.icescream3.basic:player-basic-monthly"
+    },
+    {
+      "package_name": "com.keplerians.icescream3",
+      "platform": "android",
+      "plan_id": 3,
+      "product_id": "com.icescream3.basic:player-basic-yearly"
+    },
+    {
+      "package_name": "com.keplerians.icescream3",
+      "platform": "ios",
+      "plan_id": 1,
+      "product_id": "com.icescream3.basic"
+    },
+    {
+      "package_name": "com.keplerians.icescream3",
+      "platform": "ios",
+      "plan_id": 3,
+      "product_id": "com.icescream3.basic_yearly"
+    },
+    {
+      "package_name": "com.keplerians.icescream4",
+      "platform": "android",
+      "plan_id": 1,
+      "product_id": "com.icescream4.basic:player-basic-monthly"
+    },
+    {
+      "package_name": "com.keplerians.icescream4",
+      "platform": "android",
+      "plan_id": 3,
+      "product_id": "com.icescream4.basic:player-basic-yearly"
+    },
+    {
+      "package_name": "com.keplerians.icescream4",
+      "platform": "ios",
+      "plan_id": 1,
+      "product_id": "com.icescream4.basic"
+    },
+    {
+      "package_name": "com.keplerians.icescream4",
+      "platform": "ios",
+      "plan_id": 3,
+      "product_id": "com.icescream4.basic_yearly"
+    },
+    {
+      "package_name": "com.keplerians.icescreamtwo",
+      "platform": "android",
+      "plan_id": 1,
+      "product_id": "com.icescreamtwo.basic:player-basic-monthly"
+    },
+    {
+      "package_name": "com.keplerians.icescreamtwo",
+      "platform": "android",
+      "plan_id": 3,
+      "product_id": "com.icescreamtwo.basic:player-basic-yearly"
+    },
+    {
+      "package_name": "com.keplerians.icescreamtwo",
+      "platform": "ios",
+      "plan_id": 1,
+      "product_id": "com.icescreamtwo.basic"
+    },
+    {
+      "package_name": "com.keplerians.icescreamtwo",
+      "platform": "ios",
+      "plan_id": 3,
+      "product_id": "com.icescreamtwo.basic_yearly"
+    },
+    {
+      "package_name": "com.keplerians.icescream.united",
+      "platform": "ios",
+      "plan_id": 1,
+      "product_id": "com.icescreamunited.basic"
+    },
+    {
+      "package_name": "com.keplerians.icescream.united",
+      "platform": "ios",
+      "plan_id": 3,
+      "product_id": "com.icescreamunited.basic_yearly"
+    },
+    {
+      "package_name": "com.keplerians.icescreamunited",
+      "platform": "android",
+      "plan_id": 1,
+      "product_id": "com.icescreamunited.basic:player-basic-monthly"
+    },
+    {
+      "package_name": "com.keplerians.icescreamunited",
+      "platform": "android",
+      "plan_id": 3,
+      "product_id": "com.icescreamunited.basic:player-basic-yearly"
+    },
+    {
+      "package_name": "com.keplerians.network",
+      "platform": "android",
+      "plan_id": 1,
+      "product_id": "com.knetwork.basic:player-basic-monthly"
+    },
+    {
+      "package_name": "com.keplerians.network",
+      "platform": "android",
+      "plan_id": 3,
+      "product_id": "com.knetwork.basic:player-basic-annual"
+    },
+    {
+      "package_name": "com.keplerians.psychopathhunt",
+      "platform": "ios",
+      "plan_id": 1,
+      "product_id": "com.mrmeat.basic"
+    },
+    {
+      "package_name": "com.keplerians.psychopathhunt",
+      "platform": "ios",
+      "plan_id": 3,
+      "product_id": "com.mrmeat.basic_yearly"
+    },
+    {
+      "package_name": "com.keplerians.thenun",
+      "platform": "ios",
+      "plan_id": 1,
+      "product_id": "com.evilnun.basic"
+    },
+    {
+      "package_name": "com.keplerians.thenun",
+      "platform": "ios",
+      "plan_id": 3,
+      "product_id": "com.evilnun.basic_yearly"
+    }
+  ],
+  "generated_at": "2027-01-01T11:42:42.402Z"
+}

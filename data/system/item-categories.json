@@ -1,0 +1,128 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-10-23T09:22:20.256Z",
+  "categories": [
+    {
+      "id": "2",
+      "name": "Avatares",
+      "name_key": "store:categories.avatars",
+      "description": "Avatares",
+      "description_key": "store:categories.2.description",
+      "icon_url": "",
+      "sort_order": 0,
+      "game_title_id": null,
+      "item_count": "45"
+    },
+    {
+      "id": "3",
+      "name": "Fondos",
+      "name_key": "store:categories.backgrounds",
+      "description": "Fondos para el perfil",
+      "description_key": "store:categories.3.description",
+      "icon_url": null,
+      "sort_order": 0,
+      "game_title_id": null,
+      "item_count": "20"
+    },
+    {
+      "id": "1",
+      "name": "Marcos",
+      "name_key": "store:categories.frames",
+      "description": "",
+      "description_key": "store:categories.1.description",
+      "icon_url": "",
+      "sort_order": 0,
+      "game_title_id": null,
+      "item_count": "28"
+    },
+    {
+      "id": "8",
+      "name": "Consumibles",
+      "name_key": "store:categories.consumables",
+      "description": null,
+      "description_key": null,
+      "icon_url": null,
+      "sort_order": 4,
+      "game_title_id": null,
+      "item_count": "9"
+    },
+    {
+      "id": "9",
+      "name": "Coin Packs",
+      "name_key": "store:categories.coinPack",
+      "description": null,
+      "description_key": null,
+      "icon_url": null,
+      "sort_order": 5,
+      "game_title_id": null,
+      "item_count": "18"
+    },
+    {
+      "id": "12",
+      "name": "Kepler Coins",
+      "name_key": "store:categories.keplerCoins",
+      "description": "Packs de Kepler Coins",
+      "description_key": null,
+      "icon_url": null,
+      "sort_order": 6,
+      "game_title_id": null,
+      "item_count": "4"
+    },
+    {
+      "id": "10",
+      "name": "Medals",
+      "name_key": null,
+      "description": "Achievement medals and trophies",
+      "description_key": null,
+      "icon_url": null,
+      "sort_order": 10,
+      "game_title_id": null,
+      "item_count": 0
+    },
+    {
+      "id": "6",
+      "name": "Stories",
+      "name_key": "store:categories.stories",
+      "description": "Unlock items for stories",
+      "description_key": "store:category.stories.description",
+      "icon_url": null,
+      "sort_order": 20,
+      "game_title_id": null,
+      "item_count": "8"
+    },
+    {
+      "id": "11",
+      "name": "Packs",
+      "name_key": "store:categories.packs",
+      "description": null,
+      "description_key": null,
+      "icon_url": null,
+      "sort_order": 50,
+      "game_title_id": null,
+      "item_count": "3"
+    },
+    {
+      "id": "5",
+      "name": "Subscriptions",
+      "name_key": "item_category.subscriptions.name",
+      "description": "Subscription time packages that can be gifted or purchased",
+      "description_key": "item_category.subscriptions.description",
+      "icon_url": "/data/CDN/knetwork/images/categories/subscriptions.png",
+      "sort_order": 1000,
+      "game_title_id": null,
+      "item_count": "4"
+    }
+  ],
+  "stats": {
+    "1": "28",
+    "2": "45",
+    "3": "20",
+    "5": "4",
+    "6": "8",
+    "8": "9",
+    "9": "18",
+    "11": "3",
+    "12": "4",
+    "null": "79"
+  }
+}

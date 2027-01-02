@@ -1,0 +1,80 @@
+{
+  "version": "2.0",
+  "generated_at": "2026-11-18T18:21:18.896Z",
+  "global": null,
+  "by_category": {
+    "1": null,
+    "2": null,
+    "3": null,
+    "5": null,
+    "6": null,
+    "8": null,
+    "9": null,
+    "10": null
+  },
+  "by_item": {
+    "553": {
+      "id": "en1_launch_2026",
+      "name_key": "common:KN_Text_LaunchOffer",
+      "ends_at": "2026-12-04T23:00:00.000Z",
+      "discount_type": "percentage",
+      "discount_value": 50
+    },
+    "554": {
+      "id": "en1_launch_2026",
+      "name_key": "common:KN_Text_LaunchOffer",
+      "ends_at": "2026-12-04T23:00:00.000Z",
+      "discount_type": "percentage",
+      "discount_value": 50
+    },
+    "555": {
+      "id": "en1_launch_2026",
+      "name_key": "common:KN_Text_LaunchOffer",
+      "ends_at": "2026-12-04T23:00:00.000Z",
+      "discount_type": "percentage",
+      "discount_value": 50
+    },
+    "556": {
+      "id": "en1_launch_2026",
+      "name_key": "common:KN_Text_LaunchOffer",
+      "ends_at": "2026-12-04T23:00:00.000Z",
+      "discount_type": "percentage",
+      "discount_value": 50
+    },
+    "557": {
+      "id": "en1_launch_2026",
+      "name_key": "common:KN_Text_LaunchOffer",
+      "ends_at": "2026-12-04T23:00:00.000Z",
+      "discount_type": "percentage",
+      "discount_value": 50
+    },
+    "558": {
+      "id": "en1_launch_2026",
+      "name_key": "common:KN_Text_LaunchOffer",
+      "ends_at": "2026-12-04T23:00:00.000Z",
+      "discount_type": "percentage",
+      "discount_value": 50
+    },
+    "559": {
+      "id": "en1_launch_2026",
+      "name_key": "common:KN_Text_LaunchOffer",
+      "ends_at": "2026-12-04T23:00:00.000Z",
+      "discount_type": "percentage",
+      "discount_value": 50
+    },
+    "693": {
+      "id": "en1_launch_2026",
+      "name_key": "common:KN_Text_LaunchOffer",
+      "ends_at": "2026-12-04T23:00:00.000Z",
+      "discount_type": "percentage",
+      "discount_value": 50
+    },
+    "694": {
+      "id": "en1_launch_2026",
+      "name_key": "common:KN_Text_LaunchOffer",
+      "ends_at": "2026-12-04T23:00:00.000Z",
+      "discount_type": "percentage",
+      "discount_value": 50
+    }
+  }
+}

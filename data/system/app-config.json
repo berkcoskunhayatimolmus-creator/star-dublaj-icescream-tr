@@ -1,0 +1,52 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-12-30T11:51:22.807Z",
+  "navigation": [
+    {
+      "id": "stories",
+      "nameKey": "navigation.play",
+      "icon": "/assets/icons/play.webp",
+      "order": 1
+    },
+    {
+      "id": "rewards",
+      "nameKey": "navigation.missions",
+      "icon": "/assets/icons/menu_milestones.webp",
+      "order": 2
+    },
+    {
+      "id": "store",
+      "nameKey": "navigation.store",
+      "icon": "/assets/icons/menu_shop.webp",
+      "order": 4
+    },
+    {
+      "id": "subscription",
+      "nameKey": "navigation.subscription",
+      "icon": "/assets/icons/Copa.webp",
+      "order": 5
+    }
+  ],
+  "storeCategories": [
+    {
+      "id": 2,
+      "nameKey": "store:categories.avatars",
+      "order": 0
+    },
+    {
+      "id": 1,
+      "nameKey": "store:categories.frames",
+      "order": 1
+    },
+    {
+      "id": 3,
+      "nameKey": "store:categories.backgrounds",
+      "order": 2
+    },
+    {
+      "id": 6,
+      "nameKey": "store:categories.stories",
+      "order": 3
+    }
+  ]
+}

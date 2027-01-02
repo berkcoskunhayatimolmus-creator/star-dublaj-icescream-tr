@@ -1,0 +1,659 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-19T17:09:44.346Z",
+  "games": {
+    "1": {
+      "id": "1",
+      "name": "Ice Scream 6",
+      "code": "ice_scream_6",
+      "icon": "game_icons/1737590021440-292059105-IS6_ICON_Render_Rod_1_256.png?v=1784111049658",
+      "logo": "games/logos/IS6_Logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.icescream6",
+          "app_store_id": "",
+          "min_version": "1.0.2",
+          "current_version": "1.2.5371",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 9,
+      "name_key": "common.game.ice_scream_6",
+      "franchise_code": "ice_scream",
+      "screenshots": [
+        "games/store/ice_scream_6/screenshot_1_w512.jpg",
+        "games/store/ice_scream_6/screenshot_2_w512.jpg",
+        "games/store/ice_scream_6/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "2": {
+      "id": "2",
+      "name": "Evil Nun 1",
+      "code": "evil_nun_1",
+      "icon": "game_icons/EN1_KN_icon.png?v=1795347016503",
+      "logo": "games/logos/EN_logo.png?v=1777909663000",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.evilnun",
+          "app_store_id": "1410194646",
+          "min_version": "1.8.0",
+          "current_version": "2.0.9625",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.thenun",
+          "app_store_id": "1410194646",
+          "min_version": "1.8.0",
+          "current_version": "2.0.9598",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 2,
+      "name_key": "common.game.evil_nun_1",
+      "franchise_code": "evil_nun",
+      "screenshots": [
+        "games/store/evil_nun_1/screenshot_1_w512.jpg",
+        "games/store/evil_nun_1/screenshot_2_w512.jpg",
+        "games/store/evil_nun_1/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "3": {
+      "id": "3",
+      "name": "Ice Scream 1",
+      "code": "ice_scream_1",
+      "icon": "game_icons/IS1_KN_icon.png?v=1789241977000",
+      "logo": "games/logos/IS1_logo.png?v=1777909663000",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.icescream",
+          "app_store_id": "1480827449",
+          "min_version": "1.3.4608",
+          "current_version": "1.3.4657",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.icescream",
+          "app_store_id": "1480827449",
+          "min_version": "1.4.4906",
+          "current_version": "1.4.4966",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 4,
+      "name_key": "common.game.iceScream1",
+      "franchise_code": "ice_scream",
+      "screenshots": [
+        "games/store/ice_scream_1/screenshot_1_w512.jpg",
+        "games/store/ice_scream_1/screenshot_2_w512.jpg",
+        "games/store/ice_scream_1/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "4": {
+      "id": "4",
+      "name": "Ice Scream 5",
+      "code": "ice_scream_5",
+      "icon": "game_icons/1737589995662-362180187-IS5_icon_New_1_256.png?v=1784111049658",
+      "logo": "games/logos/IS5_Logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.icescream5",
+          "app_store_id": "",
+          "min_version": "1.0.3",
+          "current_version": "1.3.5370",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 8,
+      "name_key": "common.game.ice_scream_5",
+      "franchise_code": "ice_scream",
+      "screenshots": [
+        "games/store/ice_scream_5/screenshot_1_w512.jpg",
+        "games/store/ice_scream_5/screenshot_2_w512.jpg",
+        "games/store/ice_scream_5/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "5": {
+      "id": "5",
+      "name": "Ice Scream 2",
+      "code": "ice_scream_2",
+      "icon": "game_icons/IS2_KN_icon.png?v=1789241977000",
+      "logo": "games/logos/IS2_logo.png?v=1777909663000",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.icescreamtwo",
+          "app_store_id": "1488473484",
+          "min_version": "2.0.3304",
+          "current_version": "2.0.3359",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.icescreamtwo",
+          "app_store_id": "1488473484",
+          "min_version": "2.0.3298",
+          "current_version": "2.0.3332",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 5,
+      "name_key": "common.game.iceScream2",
+      "franchise_code": "ice_scream",
+      "screenshots": [
+        "games/store/ice_scream_2/screenshot_1_w512.jpg",
+        "games/store/ice_scream_2/screenshot_2_w512.jpg",
+        "games/store/ice_scream_2/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "6": {
+      "id": "6",
+      "name": "Ice Scream 4",
+      "code": "ice_scream_4",
+      "icon": "game_icons/1737397221236-661223944-IS4_Icon_256.png?v=1797700159841",
+      "logo": "games/logos/IS4_Logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.icescream4",
+          "app_store_id": "1559784375",
+          "min_version": "1.0.5",
+          "current_version": "1.4.557",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.icescream4",
+          "app_store_id": "1559784375",
+          "min_version": "1.0.5",
+          "current_version": "1.4.552",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 7,
+      "name_key": "common.game.ice_scream_4",
+      "franchise_code": "ice_scream",
+      "screenshots": [
+        "games/store/ice_scream_4/screenshot_1_w512.jpg",
+        "games/store/ice_scream_4/screenshot_2_w512.jpg",
+        "games/store/ice_scream_4/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "7": {
+      "id": "7",
+      "name": "Evil Nun 2",
+      "code": "evil_nun_2",
+      "icon": "game_icons/1737397172153-231246209-EN2_Icon_256.png?v=1784111049658",
+      "logo": "games/logos/EN2_logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.evilnun2",
+          "app_store_id": "",
+          "min_version": "1.0.5",
+          "current_version": "1.3",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.evilnun2",
+          "app_store_id": "1535339648",
+          "min_version": "1.0.5",
+          "current_version": "",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 3,
+      "name_key": "common.game.evil_nun_2",
+      "franchise_code": "evil_nun",
+      "screenshots": [
+        "games/store/evil_nun_2/screenshot_1_w512.jpg",
+        "games/store/evil_nun_2/screenshot_2_w512.jpg",
+        "games/store/evil_nun_2/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "8": {
+      "id": "8",
+      "name": "Ice Scream 8",
+      "code": "ice_scream_8",
+      "icon": "game_icons/1737397072855-392020528-IS8_Icon_256.png?v=1784111049658",
+      "logo": "games/logos/IS8_Logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.icescream8",
+          "app_store_id": "6467519485",
+          "min_version": "1.0.0",
+          "current_version": "2.2.7",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.icescream8",
+          "app_store_id": "6467519485",
+          "min_version": "1.0.0",
+          "current_version": "2.2.14",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 11,
+      "name_key": "common.game.ice_scream_8",
+      "franchise_code": "ice_scream",
+      "screenshots": [
+        "games/store/ice_scream_8/screenshot_1_w512.jpg",
+        "games/store/ice_scream_8/screenshot_2_w512.jpg",
+        "games/store/ice_scream_8/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "9": {
+      "id": "9",
+      "name": "Evil Nun Rush",
+      "code": "evil_nun_rush",
+      "icon": "game_icons/ENRush_Icon_256.png?v=1784111894204",
+      "logo": "games/logos/ENRush_Logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.evilnunrush",
+          "app_store_id": "",
+          "min_version": "1.0.0",
+          "current_version": "",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.evilnunrush",
+          "app_store_id": "1615808739",
+          "min_version": "1.0.0",
+          "current_version": "",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 1,
+      "name_key": "common.game.evil_nun_rush",
+      "franchise_code": "evil_nun",
+      "screenshots": [
+        "games/store/evil_nun_rush/screenshot_1_w512.jpg",
+        "games/store/evil_nun_rush/screenshot_2_w512.jpg",
+        "games/store/evil_nun_rush/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "10": {
+      "id": "10",
+      "name": "Horror Brawl",
+      "code": "horror_brawl",
+      "icon": "game_icons/1737397187099-626412548-HB_Icon_256.png?v=1784111049658",
+      "logo": "games/logos/HB_logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.horrorbrawl",
+          "app_store_id": "1545171714",
+          "min_version": "1.0.0",
+          "current_version": "1.6.7",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.horrorbrawl",
+          "app_store_id": "1545171714",
+          "min_version": "1.0.0",
+          "current_version": "1.6.7",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 18,
+      "name_key": "common.game.horror_brawl",
+      "franchise_code": "horror_brawl",
+      "screenshots": [
+        "games/store/horror_brawl/screenshot_1_w512.jpg",
+        "games/store/horror_brawl/screenshot_2_w512.jpg",
+        "games/store/horror_brawl/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "11": {
+      "id": "11",
+      "name": "Mr Meat 2",
+      "code": "mr_meat_2",
+      "icon": "game_icons/1737397119534-238225450-MM2_Icon_256.png?v=1784111049658",
+      "logo": "games/logos/MM2_logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.mrmeat2",
+          "app_store_id": "1620349110",
+          "min_version": "1.0.2",
+          "current_version": "1.3.3305",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.mrmeat2",
+          "app_store_id": "1620349110",
+          "min_version": "1.0.2",
+          "current_version": "1.1.4",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 16,
+      "name_key": "common.game.mr_meat_2",
+      "franchise_code": "mr_meat",
+      "screenshots": [
+        "games/store/mr_meat_2/screenshot_1_w512.jpg",
+        "games/store/mr_meat_2/screenshot_2_w512.jpg",
+        "games/store/mr_meat_2/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "13": {
+      "id": "13",
+      "name": "Mr Meat 1",
+      "code": "mr_meat_1",
+      "icon": "game_icons/1737397237390-894309426-MM1_Icon_256.png?v=1788422165416",
+      "logo": "games/logos/MM1_logo.png?v=1788370780211",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.kalipsogames.psychopathhunt",
+          "app_store_id": "1457272452",
+          "min_version": "2.1.2900",
+          "current_version": "2.1.3002",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.psychopathhunt",
+          "app_store_id": "1457272452",
+          "min_version": "2.0.2898",
+          "current_version": "2.0.2995",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 15,
+      "name_key": "common.game.mr_meat_1",
+      "franchise_code": "mr_meat",
+      "screenshots": [
+        "games/store/mr_meat_1/screenshot_1_w512.jpg",
+        "games/store/mr_meat_1/screenshot_2_w512.jpg",
+        "games/store/mr_meat_1/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "15": {
+      "id": "15",
+      "name": "Ice Scream 7",
+      "code": "ice_scream_7",
+      "icon": "game_icons/1737590068558-41034248-IS7_ICON_Render_Rod_1_256.png?v=1784111049658",
+      "logo": "games/logos/IS7_Logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.icescreamseven",
+          "app_store_id": "",
+          "min_version": "1.0.0",
+          "current_version": "1.1.5372",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 10,
+      "name_key": "common.game.ice_scream_7",
+      "franchise_code": "ice_scream",
+      "screenshots": [
+        "games/store/ice_scream_7/screenshot_1_w512.jpg",
+        "games/store/ice_scream_7/screenshot_2_w512.jpg",
+        "games/store/ice_scream_7/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "16": {
+      "id": "16",
+      "name": "Ice Scream United",
+      "code": "ice_scream_united",
+      "icon": "game_icons/ISUnited_Icon_256.png?v=1793786802222",
+      "logo": "games/logos/ISU_Logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.icescreamunited",
+          "app_store_id": "1668787625",
+          "min_version": "1.0.5",
+          "current_version": "1.0.5",
+          "status": "available",
+          "status_message": null,
+          "store_url": "https://play.google.com/store/apps/details?id=com.keplerians.icescreamunited",
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.icescream.united",
+          "app_store_id": "1668787625",
+          "min_version": "1.0.5",
+          "current_version": "1.0.5",
+          "status": "available",
+          "status_message": null,
+          "store_url": "https://apps.apple.com/app/id1668787625",
+          "is_published": true
+        }
+      ],
+      "sortOrder": 14,
+      "name_key": "common.game.ice_scream_united",
+      "franchise_code": "ice_scream",
+      "screenshots": [
+        "games/store/ice_scream_united/screenshot_1_w512.jpg",
+        "games/store/ice_scream_united/screenshot_2_w512.jpg",
+        "games/store/ice_scream_united/screenshot_3_w512.jpg"
+      ],
+      "play_style": "multiplayer",
+      "banner": "games/banner/ice_scream_united/1793301797165-70606c23.jpg"
+    },
+    "17": {
+      "id": "17",
+      "name": "Angry King",
+      "code": "angry_king",
+      "icon": "game_icons/AK_Icon_256.png?v=1784111894204",
+      "logo": "games/logos/AK_Logo.png?v=1784111231316",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.angryking",
+          "app_store_id": "6446140549",
+          "min_version": "1.0.0",
+          "current_version": "",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.angryking",
+          "app_store_id": "6446140549",
+          "min_version": "1.0.0",
+          "current_version": "",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 17,
+      "name_key": "common.game.angry_king",
+      "franchise_code": "angry_king",
+      "screenshots": [
+        "games/store/angry_king/screenshot_1_w512.jpg",
+        "games/store/angry_king/screenshot_2_w512.jpg",
+        "games/store/angry_king/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "18": {
+      "id": "18",
+      "name": "Ice Scream Friends",
+      "code": "ice_scream_friends",
+      "icon": "game_icons/ISFriends_Icon_256.png?v=1784924030000",
+      "logo": "games/logos/ISF_Logo.png?v=1784924873000",
+      "platforms": [
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.icescreamfriends",
+          "app_store_id": "1576684436",
+          "min_version": "1.0.0",
+          "current_version": "1.3.6",
+          "status": "store",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 12,
+      "name_key": "common.game.ice_scream_friends",
+      "franchise_code": "ice_scream",
+      "screenshots": [
+        "games/store/ice_scream_friends/screenshot_1_w512.jpg",
+        "games/store/ice_scream_friends/screenshot_2_w512.jpg",
+        "games/store/ice_scream_friends/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    },
+    "20": {
+      "id": "20",
+      "name": "Ice Scream 3",
+      "code": "ice_scream_3",
+      "icon": "game_icons/IS3_KN_icon.png?v=1789241977000",
+      "logo": "games/logos/IS3_Logo.png?v=1777909663000",
+      "platforms": [
+        {
+          "platform": "android",
+          "package_name": "com.keplerians.icescream3",
+          "app_store_id": "1498647947",
+          "min_version": "1.3.5242",
+          "current_version": "1.3.5293",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        },
+        {
+          "platform": "ios",
+          "package_name": "com.keplerians.icescream3",
+          "app_store_id": "1498647947",
+          "min_version": "1.3.5239",
+          "current_version": "1.3.5287",
+          "status": "available",
+          "status_message": null,
+          "store_url": null,
+          "is_published": true
+        }
+      ],
+      "sortOrder": 6,
+      "name_key": "common.game.iceScream3",
+      "franchise_code": "ice_scream",
+      "screenshots": [
+        "games/store/ice_scream_3/screenshot_1_w512.jpg",
+        "games/store/ice_scream_3/screenshot_2_w512.jpg",
+        "games/store/ice_scream_3/screenshot_3_w512.jpg"
+      ],
+      "play_style": "stories",
+      "banner": null
+    }
+  }
+}

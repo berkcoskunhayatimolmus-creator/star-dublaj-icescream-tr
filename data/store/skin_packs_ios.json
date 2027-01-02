@@ -1,0 +1,1250 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "slot": "Charlie",
+      "id": "Easter",
+      "path": "SkinVisuals/Characters/Charlie/CharlieBunnySkin",
+      "scale": 1,
+      "file": "charlie_easter_ff3bee4cbbd4.bundle",
+      "bytes": 1583814,
+      "sha256": "ff3bee4cbbd4b757d1372a1afc33963a18acc03643a99fa332b11b34bdad9f38",
+      "rev": 1,
+      "source": "093b85c86aa4b6e9",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Charlie",
+      "id": "PreRegister",
+      "path": "SkinVisuals/Characters/Charlie/CharlieChefSkin",
+      "scale": 1,
+      "file": "charlie_preregister_e5e86ce9ecd7.bundle",
+      "bytes": 1550563,
+      "sha256": "e5e86ce9ecd7b75a6fbed2c81dc149f761b6e83854bf460b821e732ba453cf67",
+      "rev": 1,
+      "source": "9d6bdf0fff34d397",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Charlie",
+      "id": "Top",
+      "path": "SkinVisuals/Characters/Charlie/CharlieKingSkin",
+      "scale": 1,
+      "file": "charlie_top_52100d542062.bundle",
+      "bytes": 1965551,
+      "sha256": "52100d54206240c49b02c144207feba1fe2abcba550ed5184eee6e1b67657676",
+      "rev": 1,
+      "source": "b4663810465b45b7",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Charlie",
+      "id": "Nutcracker",
+      "path": "SkinVisuals/Characters/Charlie/CharlieNutcrackerSkin",
+      "scale": 1,
+      "file": "charlie_nutcracker_e461c4836c67.bundle",
+      "bytes": 1782719,
+      "sha256": "e461c4836c67013650a1ee971bb63dfa280a69b5482c3ff16777bb00828f6d45",
+      "rev": 1,
+      "source": "f71acb142e63eb00",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_ALPHACLIP _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Charlie",
+      "id": "Christmas",
+      "path": "SkinVisuals/Characters/Charlie/CharlieRedNoseSkin",
+      "scale": 1,
+      "file": "charlie_christmas_e90cbe72c5c2.bundle",
+      "bytes": 1837085,
+      "sha256": "e90cbe72c5c23985ef45733cca94055479a84a795311d3d9ed189fb2f1292145",
+      "rev": 1,
+      "source": "bd0f7f0a9cbf6f99",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Charlie",
+      "id": "Base1",
+      "path": "SkinVisuals/Characters/Charlie/CharlieRunnerPillarSkin",
+      "scale": 1,
+      "file": "charlie_base1_4c48bd1defdf.bundle",
+      "bytes": 1102824,
+      "sha256": "4c48bd1defdf974745eaf43278d0c08a8b0971848778a24653fc446890888bcd",
+      "rev": 1,
+      "source": "d4a156bc7c2a4c5f",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Charlie",
+      "id": "Spooky",
+      "path": "SkinVisuals/Characters/Charlie/CharlieWyseSkin",
+      "scale": 1,
+      "file": "charlie_spooky_b26f49d6d172.bundle",
+      "bytes": 953457,
+      "sha256": "b26f49d6d172ba4d1266878523a86e3d332d82c6fb93a92a2b9888c151084a96",
+      "rev": 1,
+      "source": "baff0cf268547f3a",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "EvilNun",
+      "id": "Knight",
+      "path": "SkinVisuals/Characters/EvilNun/EN1_MDL_SKIN_EvilNun_Knight",
+      "scale": 1,
+      "file": "evilnun_knight_f266542b9e36.bundle",
+      "bytes": 915168,
+      "sha256": "f266542b9e36a47479b9b8326f85c1e8042b9dba38c4e07e77a95495113ae5da",
+      "rev": 1,
+      "source": "019b366c822fbfdc",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "EvilNun",
+      "id": "Queen",
+      "path": "SkinVisuals/Characters/EvilNun/EN1_MDL_SKIN_EvilNun_Queen",
+      "scale": 1,
+      "file": "evilnun_queen_504e75b7aa1b.bundle",
+      "bytes": 1161661,
+      "sha256": "504e75b7aa1b2e39f7e0b31fd91314153a380c1f00b2041178c56f4ef399e27f",
+      "rev": 1,
+      "source": "a53a9d964974f344",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "EvilNun",
+      "id": "Remaster",
+      "path": "SkinVisuals/Characters/EvilNun/EN1_MDL_SKIN_EvilNun_Remaster",
+      "scale": 1,
+      "file": "evilnun_remaster_bdd2bede0e75.bundle",
+      "bytes": 2638252,
+      "sha256": "bdd2bede0e757503fcef41974e148cebc2e936eeab3215aaebe4b714298b4a5b",
+      "rev": 1,
+      "source": "062b4d2e8d363a02",
+      "shaders": [
+        "Keplerians/Skins/EvilNunRemasterEyeGlow|",
+        "Keplerians/Skins/EvilNunRemasterEyes|",
+        "Keplerians/Skins/EvilNunRemasterLit|",
+        "Keplerians/Skins/EvilNunRemasterMatcap|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.EvilNunRemasterBridge, Keplerians.Skins",
+        "Keplerians.Skins.EvilNunRemasterFace, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "EvilNun",
+      "id": "Robot",
+      "path": "SkinVisuals/Characters/EvilNun/EN1_MDL_SKIN_EvilNun_Robot",
+      "scale": 1,
+      "file": "evilnun_robot_639db38837bf.bundle",
+      "bytes": 1183435,
+      "sha256": "639db38837bfc128a69eaa5bf2afdd91a51c2d0ad8009d514efcd5be40d6442a",
+      "rev": 1,
+      "source": "fa3954b7ece8e23c",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "EvilNun",
+      "id": "Young",
+      "path": "SkinVisuals/Characters/EvilNun/EN1_MDL_SKIN_EvilNun_Young",
+      "scale": 1,
+      "file": "evilnun_young_b090d9810ca7.bundle",
+      "bytes": 1184773,
+      "sha256": "b090d9810ca742f38d79b4fd616e3eaa56de2ab13baa0eb58e57a2e52dc2e992",
+      "rev": 1,
+      "source": "da6990df45901182",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "EvilNun",
+      "id": "Krampus",
+      "path": "SkinVisuals/Characters/EvilNun/KN_MDL_SKIN_Krampus",
+      "scale": 1,
+      "file": "evilnun_krampus_41fbe15067b3.bundle",
+      "bytes": 2804921,
+      "sha256": "41fbe15067b32a53b28aca6c0eee9cd75e397b7e106eae28267bd6063c17c0c4",
+      "rev": 1,
+      "source": "029cdbcfe1028daa",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J",
+      "id": "PreRegister",
+      "path": "SkinVisuals/Characters/J/JSkin_Bully",
+      "scale": 1,
+      "file": "j_preregister_672af26e2ad4.bundle",
+      "bytes": 1417461,
+      "sha256": "672af26e2ad4662a7594a5f76d23fed30cb4e425423b19dcfbc01e1ae9662722",
+      "rev": 1,
+      "source": "b7955ba7a0e3ce42",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J",
+      "id": "Top",
+      "path": "SkinVisuals/Characters/J/JSkin_Daredevil",
+      "scale": 1,
+      "file": "j_top_53d89b3e8c6b.bundle",
+      "bytes": 1423031,
+      "sha256": "53d89b3e8c6b81087800ba6ca14ce772320f4ccd6df235788d4e54317e83630c",
+      "rev": 1,
+      "source": "f88d6d4984433408",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_ALPHACLIP _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "J",
+      "id": "Hooded",
+      "path": "SkinVisuals/Characters/J/JSkin_Hooded",
+      "scale": 1,
+      "file": "j_hooded_1e1300a2ef10.bundle",
+      "bytes": 1188308,
+      "sha256": "1e1300a2ef10b91190c68c527d7bab290bdbe85914ab8800e9a55a34dec744a7",
+      "rev": 1,
+      "source": "a17323a7c686ed8b",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_ALPHACLIP _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinBodyMorphSync, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J",
+      "id": "Spooky",
+      "path": "SkinVisuals/Characters/J/JSkin_Json",
+      "scale": 1,
+      "file": "j_spooky_755f66d48291.bundle",
+      "bytes": 1114249,
+      "sha256": "755f66d482913c97e00106a44120e3a5ce43c1c40719ea40679c4bcbdc37c3b9",
+      "rev": 1,
+      "source": "7d4c175c7f420b96",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J",
+      "id": "Easter",
+      "path": "SkinVisuals/Characters/J/JSkin_Rabbit",
+      "scale": 1,
+      "file": "j_easter_c9989c11d8ee.bundle",
+      "bytes": 1568946,
+      "sha256": "c9989c11d8eed776f2778e405ee9693fafbb183b0bcc4e4b74ffca880ae672ea",
+      "rev": 1,
+      "source": "6311abb882016257",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J",
+      "id": "Christmas",
+      "path": "SkinVisuals/Characters/J/JSkin_Santa",
+      "scale": 1,
+      "file": "j_christmas_a52e679ab0c9.bundle",
+      "bytes": 1549280,
+      "sha256": "a52e679ab0c916b8c3642cbe17a9a8886518c7824683e9b9a1af964948fd6bc8",
+      "rev": 1,
+      "source": "eaa7591cf87a2bf7",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J",
+      "id": "Base1",
+      "path": "SkinVisuals/Characters/J/JSkin_Super",
+      "scale": 1,
+      "file": "j_base1_cce5d733b102.bundle",
+      "bytes": 1083193,
+      "sha256": "cce5d733b1024b150623947bf141e7216aee6a1e6f55f33b0777d6beb49480f2",
+      "rev": 1,
+      "source": "4ca31b62ec9e5a98",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Lis",
+      "id": "PreRegister",
+      "path": "SkinVisuals/Characters/Lis/LisALaModeSkin",
+      "scale": 1,
+      "file": "lis_preregister_b25f5a08feb2.bundle",
+      "bytes": 1417167,
+      "sha256": "b25f5a08feb29928d7a21d5618bb11ffa4345a95e9af987afdd1cc475d3a78d0",
+      "rev": 1,
+      "source": "6a102442782c6298",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Lis",
+      "id": "Easter",
+      "path": "SkinVisuals/Characters/Lis/LisBunnySkin",
+      "scale": 1,
+      "file": "lis_easter_206b55dc6e65.bundle",
+      "bytes": 1568051,
+      "sha256": "206b55dc6e65104de318cc47ed80eb37f278773e47f214385873f055f3de7ec3",
+      "rev": 1,
+      "source": "20ffc32032f4a46b",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Lis",
+      "id": "Christmas",
+      "path": "SkinVisuals/Characters/Lis/LisElfSkin",
+      "scale": 1,
+      "file": "lis_christmas_4ee51f78b5fc.bundle",
+      "bytes": 1892063,
+      "sha256": "4ee51f78b5fc6ed0a736f3251021bc4cf637845f2157bc41a42e62711f859bb2",
+      "rev": 1,
+      "source": "c4097f70a5aac7a6",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Lis",
+      "id": "Fairy",
+      "path": "SkinVisuals/Characters/Lis/LisFairySkin",
+      "scale": 1,
+      "file": "lis_fairy_a23150f59cdc.bundle",
+      "bytes": 1760157,
+      "sha256": "a23150f59cdc35f4fae049f080f60cb685e9cd2cc446a08722613f3d88d6c374",
+      "rev": 1,
+      "source": "7969c9df8099b3be",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_ALPHACLIP _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Lis",
+      "id": "Base1",
+      "path": "SkinVisuals/Characters/Lis/LisHamsterSkin",
+      "scale": 1,
+      "file": "lis_base1_91980d251699.bundle",
+      "bytes": 1078132,
+      "sha256": "91980d251699fd1b385f37dabb299bc44dd38a6636d9c68bcb8853f4dab74ad7",
+      "rev": 1,
+      "source": "7aa37abbf1b1684a",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Lis",
+      "id": "Spooky",
+      "path": "SkinVisuals/Characters/Lis/LisIsabelleSkin",
+      "scale": 1,
+      "file": "lis_spooky_2b6929f382e3.bundle",
+      "bytes": 1177599,
+      "sha256": "2b6929f382e3416634e9c5655c38375d8df2b9e8d9eaac224b94f336a538c3a6",
+      "rev": 1,
+      "source": "3b71eaed08858d49",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Lis",
+      "id": "Top",
+      "path": "SkinVisuals/Characters/Lis/LisScientistSkin",
+      "scale": 1,
+      "file": "lis_top_73839dde2a1f.bundle",
+      "bytes": 1751446,
+      "sha256": "73839dde2a1f903fa4c87f5c5e8840ed744a748002f9f32ea90d9fbe98031841",
+      "rev": 1,
+      "source": "a3635cb5c09aeff4",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "MrMeat",
+      "id": "Hallowmeat",
+      "path": "SkinVisuals/Characters/MM/KN_MDL_SKIN_HallowMeat",
+      "scale": 1,
+      "file": "mrmeat_hallowmeat_59ca4677cc89.bundle",
+      "bytes": 1963825,
+      "sha256": "59ca4677cc8909451c6d0fd9e320ee73c1d37bde581873e9691b6b7f1841c12a",
+      "rev": 1,
+      "source": "2afc5518dad37cf9",
+      "shaders": [
+        "Mobile/Diffuse|",
+        "Standard|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "MrMeat",
+      "id": "Butcher",
+      "path": "SkinVisuals/Characters/MM/KN_MDL_SKIN_Lumberjack",
+      "scale": 1,
+      "file": "mrmeat_butcher_b8947c480847.bundle",
+      "bytes": 2064413,
+      "sha256": "b8947c48084726d3e1a60de85993b176ad90d89f107f4b045d9134f5c0ea05bd",
+      "rev": 1,
+      "source": "fa0eb325f7b7a5ec",
+      "shaders": [
+        "Standard|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "MrMeat",
+      "id": "Santa",
+      "path": "SkinVisuals/Characters/MM/KN_MDL_SKIN_Santa",
+      "scale": 1,
+      "file": "mrmeat_santa_f91337c0ccb3.bundle",
+      "bytes": 2632647,
+      "sha256": "f91337c0ccb32e514b575138d430d1673f1dc4161701b778e2d4995211e8223e",
+      "rev": 1,
+      "source": "904161f2d0ffb271",
+      "shaders": [
+        "Standard|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "MrMeat",
+      "id": "MrMeat2",
+      "path": "SkinVisuals/Characters/MM/MM_MrMeat2",
+      "scale": 1,
+      "file": "mrmeat_mrmeat2_4dfb44ef4d43.bundle",
+      "bytes": 2215997,
+      "sha256": "4dfb44ef4d43616924a2033b04154c41132ff26bede8679af90245db71da636c",
+      "rev": 1,
+      "source": "45778fbe343de7f2",
+      "shaders": [
+        "Mobile/Diffuse|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins",
+        "UnityEngine.Camera, UnityEngine.CoreModule"
+      ]
+    },
+    {
+      "slot": "Mike",
+      "id": "Easter",
+      "path": "SkinVisuals/Characters/Mike/MikeSkin_Cottontail",
+      "scale": 1,
+      "file": "mike_easter_002780c450f3.bundle",
+      "bytes": 2215576,
+      "sha256": "002780c450f35276bb14f46794bc32897ed3857491a21bf04c1df6196834b843",
+      "rev": 1,
+      "source": "ba57eb7d1b4ce133",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Mike",
+      "id": "Christmas",
+      "path": "SkinVisuals/Characters/Mike/MikeSkin_Ginger",
+      "scale": 1,
+      "file": "mike_christmas_aa31c4dd424e.bundle",
+      "bytes": 2377526,
+      "sha256": "aa31c4dd424e9d60513e4acb0fefc9e69ccdf0e0100579ad2b16adf351ee04e0",
+      "rev": 1,
+      "source": "5f6398d3568c97e3",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Mike",
+      "id": "Base1",
+      "path": "SkinVisuals/Characters/Mike/MikeSkin_Inlove",
+      "scale": 1,
+      "file": "mike_base1_e676b84856e6.bundle",
+      "bytes": 1738153,
+      "sha256": "e676b84856e652ba2ae83adc97b005a5996b71c8b7bab2ce44837cfbd66ba2ee",
+      "rev": 1,
+      "source": "5ef1f1fa8b5b19b2",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Mike",
+      "id": "Top",
+      "path": "SkinVisuals/Characters/Mike/MikeSkin_Inventor",
+      "scale": 1,
+      "file": "mike_top_88074e6f543e.bundle",
+      "bytes": 4059290,
+      "sha256": "88074e6f543e87dc15cdd6ea0fd659cc9015f55936b7f4b363f4176c0fa55802",
+      "rev": 1,
+      "source": "bf9e41863a8cddc1",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_ALPHACLIP _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinBodyMorphSync, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Mike",
+      "id": "Spooky",
+      "path": "SkinVisuals/Characters/Mike/MikeSkin_Thriller",
+      "scale": 1,
+      "file": "mike_spooky_38f91e72047e.bundle",
+      "bytes": 1708883,
+      "sha256": "38f91e72047ee206eec8b043096cff74985fdb8dba2c8d52e31e0b505c949e80",
+      "rev": 1,
+      "source": "1e16e6c5bf1d12b9",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Mike",
+      "id": "PreRegister",
+      "path": "SkinVisuals/Characters/Mike/MikeSkin_Victory",
+      "scale": 1,
+      "file": "mike_preregister_c4de301c28fc.bundle",
+      "bytes": 1787131,
+      "sha256": "c4de301c28fc1d2bff5d8603bf660d6e4e2286b9dd4ec590f43b2507b0cb5a17",
+      "rev": 1,
+      "source": "6fe22f6caf7281a7",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins",
+        "UnityEngine.Playables.PlayableDirector, UnityEngine.DirectorModule"
+      ]
+    },
+    {
+      "slot": "Mike",
+      "id": "WinterCap",
+      "path": "SkinVisuals/Characters/Mike/MikeSkin_WinterCap",
+      "scale": 1,
+      "file": "mike_wintercap_f9403b8d661b.bundle",
+      "bytes": 2766067,
+      "sha256": "f9403b8d661b999a55b8ff80d2fbebe4470f304740a4dfa31000449e399337ee",
+      "rev": 1,
+      "source": "166542400ebda99f",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_ALPHACLIP _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinBodyMorphSync, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "Rod",
+      "id": "Winter",
+      "path": "SkinVisuals/Characters/Rod/KN_MDL_SKIN_RodChristmas2026",
+      "scale": 1,
+      "file": "rod_winter_360bf8f33f85.bundle",
+      "bytes": 990539,
+      "sha256": "360bf8f33f85e9dbccf910fd03ba82b3276a6a5cd7b7ee114860d62cf1ebe496",
+      "rev": 1,
+      "source": "8b3de89eaa9d6085",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Rod",
+      "id": "Coffee",
+      "path": "SkinVisuals/Characters/Rod/RodCoffeeSkin",
+      "scale": 1,
+      "file": "rod_coffee_ba8e9adb616a.bundle",
+      "bytes": 1038674,
+      "sha256": "ba8e9adb616ab07385adf5b514d1ad40e87e1409b6189ac168531595e51fe7f2",
+      "rev": 1,
+      "source": "683c1f28b13fe74c",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Rod",
+      "id": "Frost",
+      "path": "SkinVisuals/Characters/Rod/RodFrostSkin",
+      "scale": 1,
+      "file": "rod_frost_169fb52296d4.bundle",
+      "bytes": 907235,
+      "sha256": "169fb52296d438d1c58655182f8161ed853a22214ba9ad48eb1b2bece0dbc73a",
+      "rev": 1,
+      "source": "fb81583a300a51f8",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Rod",
+      "id": "IceDemon",
+      "path": "SkinVisuals/Characters/Rod/RodKnightSkin",
+      "scale": 1,
+      "file": "rod_icedemon_02fac3d3506f.bundle",
+      "bytes": 2601979,
+      "sha256": "02fac3d3506fac9c2fdfa0bff10fce67371862c3e3daf78a4eadd05aba71542f",
+      "rev": 1,
+      "source": "6fff86b4202e8fec",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_FROZEN _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Rod",
+      "id": "Nightmare",
+      "path": "SkinVisuals/Characters/Rod/RodNightmareSkin",
+      "scale": 1,
+      "file": "rod_nightmare_382b1f22176e.bundle",
+      "bytes": 946324,
+      "sha256": "382b1f22176ee99ad4b91214e6bdef3c2f965d610b4a0be594a3a56e6617bfd1",
+      "rev": 1,
+      "source": "0f5667a2a17523ee",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_FROZEN _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Rod",
+      "id": "NoAppron",
+      "path": "SkinVisuals/Characters/Rod/RodNoAppronSkin",
+      "scale": 1,
+      "file": "rod_noappron_2ba9c64d2396.bundle",
+      "bytes": 977061,
+      "sha256": "2ba9c64d23963ef29e9976bb25064c72ecb627b24dd3f5af5929c803a9d2e782",
+      "rev": 1,
+      "source": "3e9575e23302d6a8",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Rod",
+      "id": "OLantern",
+      "path": "SkinVisuals/Characters/Rod/RodOLanternSkin",
+      "scale": 1,
+      "file": "rod_olantern_d3f56c9aff0e.bundle",
+      "bytes": 903014,
+      "sha256": "d3f56c9aff0e3cc5d1df2c542b6b8e9348b566cd1b16c8044ae5b18da9eb8072",
+      "rev": 1,
+      "source": "85a903be961fe0ea",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": []
+    },
+    {
+      "slot": "Rod",
+      "id": "Pijama",
+      "path": "SkinVisuals/Characters/Rod/RodPijamaSkin",
+      "scale": 1,
+      "file": "rod_pijama_a9c264426df0.bundle",
+      "bytes": 784057,
+      "sha256": "a9c264426df0968c2442fd52b553f7fda4c20009fa4a984db9128ed0c11c9341",
+      "rev": 1,
+      "source": "1e5a74661cc267c8",
+      "shaders": [
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "Keplerians.Skins.SkinCosmetic, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Bauble_trap",
+      "path": "SkinVisuals/Traps/Trap_Bauble",
+      "scale": 2.5999999046325684,
+      "file": "j-trap_bauble-trap_91f47cb6f56b.bundle",
+      "bytes": 2275766,
+      "sha256": "91f47cb6f56b25cf16b05b1a5df41a4e27c1aa0b905f5ad51341392eb27f5841",
+      "rev": 1,
+      "source": "a93bb904a254315a",
+      "shaders": [
+        "Effects/Explosions/Particles/Alpha Blended|",
+        "Legacy Shaders/Particles/Additive|",
+        "Mobile/Particles/Additive|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Charlie_trap",
+      "path": "SkinVisuals/Traps/Trap_Charlie",
+      "scale": 1,
+      "file": "j-trap_charlie-trap_4bafd4eef960.bundle",
+      "bytes": 691036,
+      "sha256": "4bafd4eef960f2a9dc095571caf568a40c0bfb4f050b3abadcfb3301e3e574f4",
+      "rev": 1,
+      "source": "fce432c5cc78f626",
+      "shaders": [
+        "Legacy Shaders/Particles/Additive|",
+        "Mobile/Particles/Alpha Blended|",
+        "Particles/Standard Surface|_ALPHABLEND_ON",
+        "Standard|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Charlie_trap_base1",
+      "path": "SkinVisuals/Traps/Trap_Charlie_Base",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_charlie-trap-base1_b71b98ec2830.bundle",
+      "bytes": 878836,
+      "sha256": "b71b98ec2830877116b473eb7559b9f68d9273d74727b7653618c4ebb6043cf3",
+      "rev": 1,
+      "source": "625370b565500024",
+      "shaders": [
+        "Legacy Shaders/Particles/Additive|",
+        "Mobile/Particles/Alpha Blended|",
+        "Particles/Standard Surface|_ALPHABLEND_ON",
+        "Particles/Standard Surface|_ALPHABLEND_ON _EMISSION _FADING_ON _REQUIRE_UV2",
+        "Standard|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Charlie_trap_preregister",
+      "path": "SkinVisuals/Traps/Trap_Charlie_Preregister",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_charlie-trap-preregister_dea6102e4ed3.bundle",
+      "bytes": 836138,
+      "sha256": "dea6102e4ed32fa3362cc713a8339b0e2ec5ddd2f0e36a1b72a7bda3f95a1110",
+      "rev": 1,
+      "source": "227f9a93f113135f",
+      "shaders": [
+        "Legacy Shaders/Particles/Additive|",
+        "Mobile/Particles/Alpha Blended|",
+        "Particles/Standard Surface|_ALPHABLEND_ON",
+        "Standard|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Charlie_trap_top",
+      "path": "SkinVisuals/Traps/Trap_Charlie_Top",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_charlie-trap-top_556754b073e2.bundle",
+      "bytes": 1264732,
+      "sha256": "556754b073e2a4c5aaa615ff592976f6087274b1b00f61e46b068d1d1d6341e9",
+      "rev": 1,
+      "source": "71997263911f7693",
+      "shaders": [
+        "Legacy Shaders/Particles/Additive|",
+        "Mobile/Particles/Alpha Blended|",
+        "Particles/Standard Surface|_ALPHABLEND_ON",
+        "Standard|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "CountPumpkula_trap",
+      "path": "SkinVisuals/Traps/Trap_CountPumpkula",
+      "scale": 1.399999976158142,
+      "file": "j-trap_countpumpkula-trap_6a3047c3b7e7.bundle",
+      "bytes": 2897337,
+      "sha256": "6a3047c3b7e72519097ca8f933a8ba5da65336610e92a2b41fc1e7155133ccef",
+      "rev": 1,
+      "source": "d79e693b008ce582",
+      "shaders": [
+        "Effects/Explosions/Particles/Alpha Blended|",
+        "KNetwork/Preview/ParticleAdditive|",
+        "Legacy Shaders/Particles/Additive|",
+        "Particles/Additive_Layer|",
+        "Particles/Standard Unlit|_ALPHABLEND_ON _EMISSION _FADING_ON",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "J_trap_base_1",
+      "path": "SkinVisuals/Traps/Trap_J_Base1",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_j-trap-base-1_d376f3309770.bundle",
+      "bytes": 2259343,
+      "sha256": "d376f33097709a72c579205859fd3166c48cc4dc26ee97df7439393a787a1ee0",
+      "rev": 1,
+      "source": "b9c7d02ea8950827",
+      "shaders": [
+        "Effects/Explosions/Particles/Alpha Blended|",
+        "Legacy Shaders/Particles/Additive|",
+        "Mobile/Particles/Additive|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "J_trap_preregister",
+      "path": "SkinVisuals/Traps/Trap_J_SkinPreregister",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_j-trap-preregister_0d9dc1d5ebd5.bundle",
+      "bytes": 2248924,
+      "sha256": "0d9dc1d5ebd5d5a7b99625c547faea1e964bc79946970031fa6681f235f22089",
+      "rev": 1,
+      "source": "0f1ae919ccb1595f",
+      "shaders": [
+        "Effects/Explosions/Particles/Alpha Blended|",
+        "Legacy Shaders/Particles/Additive|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Core.ActivateRandomObjectOnStart, Keplerians.Core",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "J_trap_top",
+      "path": "SkinVisuals/Traps/Trap_J_Top",
+      "scale": 1,
+      "file": "j-trap_j-trap-top_923dd2959655.bundle",
+      "bytes": 2629216,
+      "sha256": "923dd29596559ed2b6f9ccbf765e745d59c915b13ece983fda1d50dff66f01e4",
+      "rev": 1,
+      "source": "bbd969da570ddefc",
+      "shaders": [
+        "Effects/Explosions/Particles/Alpha Blended|",
+        "Legacy Shaders/Particles/Additive|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Lis_trap",
+      "path": "SkinVisuals/Traps/Trap_Lis",
+      "scale": 1.399999976158142,
+      "file": "j-trap_lis-trap_143c552b01dc.bundle",
+      "bytes": 1335568,
+      "sha256": "143c552b01dc7314fd36403ba87093390381d13d692a9a4a61b7c216554fd845",
+      "rev": 1,
+      "source": "d9111e598a978bdf",
+      "shaders": [
+        "Campero/VFX_Standard|_MATCAPMODE_OFF _NOISECHANEL_B",
+        "Campero/VFX_Standard|_MATCAPMODE_OFF _NOISECHANEL_R",
+        "Particles/Additive_Layer|",
+        "Unlit/DiffuseMatcapMoving|_GLASS _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Core.ActivateRandomObjectOnStart, Keplerians.Core",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Lis_trap_base1",
+      "path": "SkinVisuals/Traps/Trap_Lis_Base1",
+      "scale": 1.5,
+      "file": "j-trap_lis-trap-base1_ea8b840c9337.bundle",
+      "bytes": 1354847,
+      "sha256": "ea8b840c933702e503ffce7ce46ddc77c65fc3e85583f39b8217ba600b2b1b08",
+      "rev": 1,
+      "source": "770c61a812c4b4f7",
+      "shaders": [
+        "Campero/VFX_Standard|_MATCAPMODE_OFF _NOISECHANEL_B",
+        "Campero/VFX_Standard|_MATCAPMODE_OFF _NOISECHANEL_R",
+        "Legacy Shaders/Particles/Additive|",
+        "Particles/Additive_Layer|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Core.ActivateRandomObjectOnStart, Keplerians.Core",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Lis_trap_preregister",
+      "path": "SkinVisuals/Traps/Trap_Lis_Preregister",
+      "scale": 1.399999976158142,
+      "file": "j-trap_lis-trap-preregister_655247040be5.bundle",
+      "bytes": 1287364,
+      "sha256": "655247040be5db3a9500588f2e7a4c1f528f94ba0e31c2ac892f6dbc91928b3e",
+      "rev": 1,
+      "source": "c9622f765676bb94",
+      "shaders": [
+        "Campero/VFX_Standard|_MATCAPMODE_OFF _NOISECHANEL_B",
+        "Campero/VFX_Standard|_MATCAPMODE_OFF _NOISECHANEL_R",
+        "Particles/Additive_Layer|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins",
+        "UnityEngine.MeshCollider, UnityEngine.PhysicsModule"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Lis_trap_top",
+      "path": "SkinVisuals/Traps/Trap_Lis_Top",
+      "scale": 1.399999976158142,
+      "file": "j-trap_lis-trap-top_7d41f52226d3.bundle",
+      "bytes": 1660590,
+      "sha256": "7d41f52226d377de56f27c07d6246f49693fe6437ed7179fff8fd2f5f17e6665",
+      "rev": 1,
+      "source": "cf487b8604f367af",
+      "shaders": [
+        "Campero/VFX_Standard|_MATCAPMODE_OFF _NOISECHANEL_B",
+        "Campero/VFX_Standard|_MATCAPMODE_OFF _NOISECHANEL_R",
+        "Particles/Additive_Layer|",
+        "Unlit/DiffuseMatcapMoving|_GLASS _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Mike_trap",
+      "path": "SkinVisuals/Traps/Trap_Mike",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_mike-trap_b0f5a3c5320b.bundle",
+      "bytes": 780500,
+      "sha256": "b0f5a3c5320bd6543bac304f173ce8cb4fc150d8a575b126bc9fd9bff108f8f6",
+      "rev": 1,
+      "source": "4d81bcfa484dcb3e",
+      "shaders": [
+        "KNetwork/Preview/ParticleAdditive|",
+        "Mobile/Particles/Additive|",
+        "Mobile/Particles/Alpha Blended|",
+        "Particles/Additive_Layer|",
+        "Particles/Standard Unlit|EFFECT_BUMP _ALPHABLEND_ON _FADING_ON _NORMALMAP",
+        "Particles/Standard Unlit|_ALPHABLEND_ON",
+        "Particles/Standard Unlit|_ALPHABLEND_ON _EMISSION _FADING_ON",
+        "Unlit/AlphaBlendedBW|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Mike_trap_base1",
+      "path": "SkinVisuals/Traps/Trap_Mike_Base1",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_mike-trap-base1_4fc834a569cd.bundle",
+      "bytes": 887609,
+      "sha256": "4fc834a569cd45efbc943e5682f484cef4a8d432de83f82aead00ce9bf42a856",
+      "rev": 1,
+      "source": "68ecedc02346518c",
+      "shaders": [
+        "KNetwork/Preview/ParticleAdditive|",
+        "Legacy Shaders/Particles/Additive|",
+        "Mobile/Particles/Additive|",
+        "Mobile/Particles/Alpha Blended|",
+        "Particles/Additive_Layer|",
+        "Particles/Standard Unlit|EFFECT_BUMP _ALPHABLEND_ON _FADING_ON _NORMALMAP",
+        "Particles/Standard Unlit|_ALPHABLEND_ON",
+        "Particles/Standard Unlit|_ALPHABLEND_ON _EMISSION _FADING_ON",
+        "Particles/Standard Unlit|_ALPHABLEND_ON _FADING_ON _REQUIRE_UV2",
+        "Unlit/AlphaBlendedBW|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Core.ActivateRandomObjectOnStart, Keplerians.Core",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Mike_trap_preregister",
+      "path": "SkinVisuals/Traps/Trap_Mike_Preregister",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_mike-trap-preregister_a03fa941ff27.bundle",
+      "bytes": 828863,
+      "sha256": "a03fa941ff27edd642e99ed46904afe096f9f42319213bc3ee64d63abea22aaf",
+      "rev": 1,
+      "source": "5c12b4f4503cd9fb",
+      "shaders": [
+        "KNetwork/Preview/ParticleAdditive|",
+        "Mobile/Particles/Additive|",
+        "Mobile/Particles/Alpha Blended|",
+        "Particles/Additive_Layer|",
+        "Particles/Standard Unlit|EFFECT_BUMP _ALPHABLEND_ON _FADING_ON _NORMALMAP",
+        "Particles/Standard Unlit|_ALPHABLEND_ON",
+        "Particles/Standard Unlit|_ALPHABLEND_ON _EMISSION _FADING_ON",
+        "Unlit/AlphaBlendedBW|",
+        "Unlit/DiffuseMatcapMoving|_GLASS _MATCAPMODE_MULTIPLY _NOSNOW",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins",
+        "UnityEngine.MeshCollider, UnityEngine.PhysicsModule"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Mike_trap_top",
+      "path": "SkinVisuals/Traps/Trap_Mike_Top",
+      "scale": 1.2999999523162842,
+      "file": "j-trap_mike-trap-top_9372db199c55.bundle",
+      "bytes": 1308250,
+      "sha256": "9372db199c55aac6bf891cdd93c1e4b67794e9924685b3e3e657915f4ee02691",
+      "rev": 1,
+      "source": "88c8841b89830b2a",
+      "shaders": [
+        "KNetwork/Preview/ParticleAdditive|",
+        "Mobile/Particles/Additive|",
+        "Mobile/Particles/Alpha Blended|",
+        "Particles/Additive_Layer|",
+        "Particles/Standard Unlit|EFFECT_BUMP _ALPHABLEND_ON _FADING_ON _NORMALMAP",
+        "Particles/Standard Unlit|_ALPHABLEND_ON",
+        "Particles/Standard Unlit|_ALPHABLEND_ON _EMISSION _FADING_ON",
+        "Unlit/AlphaBlendedBW|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Olla_trap",
+      "path": "SkinVisuals/Traps/Trap_Olla",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_olla-trap_530f56868325.bundle",
+      "bytes": 3569468,
+      "sha256": "530f56868325863adfeef7bf9236ef31670a52950255e95247031407afee4d25",
+      "rev": 1,
+      "source": "18b02c4ee7f6ff32",
+      "shaders": [
+        "Effects/Explosions/Particles/Alpha Blended|",
+        "Legacy Shaders/Particles/Additive|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Soap_trap",
+      "path": "SkinVisuals/Traps/Trap_Soap",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_soap-trap_f5059f27aa69.bundle",
+      "bytes": 2128089,
+      "sha256": "f5059f27aa6912f0e0d92db5fa1aed84f8351da194585c24ffcf81303430ef9f",
+      "rev": 1,
+      "source": "1786416c0b5bf46e",
+      "shaders": [
+        "Effects/Explosions/Particles/Alpha Blended|",
+        "Legacy Shaders/Particles/Additive|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Spring_trap",
+      "path": "SkinVisuals/Traps/Trap_Spring",
+      "scale": 1.2000000476837158,
+      "file": "j-trap_spring-trap_331e813b60ce.bundle",
+      "bytes": 2417303,
+      "sha256": "331e813b60ce1385a0a66b2088b334e44152a1ccb9d786fb1aa8c0656a61c75a",
+      "rev": 1,
+      "source": "24eceda5eef12002",
+      "shaders": [
+        "Effects/Explosions/Particles/Alpha Blended|",
+        "Legacy Shaders/Particles/Additive|",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    },
+    {
+      "slot": "J_trap",
+      "id": "Whisky_trap",
+      "path": "SkinVisuals/Traps/Trap_Whisky",
+      "scale": 1.399999976158142,
+      "file": "j-trap_whisky-trap_2666acb766d7.bundle",
+      "bytes": 2303270,
+      "sha256": "2666acb766d771d6f3e914f80919332ddb1ae342e9af7015532342213a1c1611",
+      "rev": 1,
+      "source": "5e48e0ff37c0fbf4",
+      "shaders": [
+        "Effects/Explosions/Particles/Alpha Blended|",
+        "KNetwork/Preview/ParticleAdditive|",
+        "Legacy Shaders/Particles/Additive|",
+        "Legacy Shaders/Self-Illumin/Diffuse|",
+        "Particles/Additive_Layer|",
+        "Particles/Standard Unlit|_ALPHABLEND_ON _EMISSION _FADING_ON",
+        "Unlit/DiffuseMatcapMoving|_MATCAPMODE_MULTIPLY _NOSNOW"
+      ],
+      "scripts": [
+        "JTrapFX, Keplerians.WeaponsAndTraps.Infrastructure",
+        "Keplerians.Skins.SetLayerByName, Keplerians.Skins"
+      ]
+    }
+  ]
+}

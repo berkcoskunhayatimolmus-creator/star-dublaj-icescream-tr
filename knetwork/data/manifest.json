@@ -1,0 +1,275 @@
+{
+  "files": {
+    "store/items.json": {
+      "hash": "39c362ac47a91b6229c9864f975ab9ee",
+      "size": 832411,
+      "lastModified": "2027-01-01T11:42:42.196Z"
+    },
+    "home/angry_king.json": {
+      "hash": "2b50411248702a75fb53d76a2dc66e58",
+      "size": 1366,
+      "lastModified": "2026-11-26T18:55:55.136Z"
+    },
+    "easter-eggs/easter-eggs.json": {
+      "hash": "4a875e42b28e1b300a25c97ac3830c85",
+      "size": 93034,
+      "lastModified": "2026-11-29T16:05:30.745Z"
+    },
+    "stories/stories.json": {
+      "hash": "e0176680d74afe87ca8dff6aafcd3a0c",
+      "size": 50033,
+      "lastModified": "2026-12-24T14:35:29.000Z"
+    },
+    "games/games.json": {
+      "hash": "16fd291525c240bb22e3640f72b06385",
+      "size": 21151,
+      "lastModified": "2026-12-19T17:09:44.600Z"
+    },
+    "medals/medals.json": {
+      "hash": "f05a10d302820184225c3873a864cdc1",
+      "size": 11000,
+      "lastModified": "2025-11-15T17:59:30.469Z"
+    },
+    "missions/dailyMissions.json": {
+      "hash": "125d383930338ad71b0b3dfa1c5c2616",
+      "size": 5336,
+      "lastModified": "2025-09-03T12:37:17.162Z"
+    },
+    "missions/missions.json": {
+      "hash": "3f23c422861d24482d412e20a7083071",
+      "size": 814452,
+      "lastModified": "2026-12-24T14:35:29.000Z"
+    },
+    "store/offers.json": {
+      "hash": "db2a5b19b38051ec94c1a6b00a0abf9b",
+      "size": 2121,
+      "lastModified": "2026-11-25T19:51:14.000Z"
+    },
+    "store/skins.json": {
+      "hash": "41ffcc67975ed368dcf5bd441ea9f419",
+      "size": 146895,
+      "lastModified": "2026-12-24T14:35:29.000Z"
+    },
+    "subscriptions/config.json": {
+      "hash": "9334d1d243fcd5f1321fdf41440f3210",
+      "size": 76784,
+      "lastModified": "2027-01-01T11:42:42.518Z"
+    },
+    "system/app-config.json": {
+      "hash": "47254b6d303f4ccba661dc1c0bacb4a7",
+      "size": 1033,
+      "lastModified": "2025-12-30T11:51:22.982Z"
+    },
+    "events/angry_king.json": {
+      "hash": "354c7680b9c31793422d2e5661b21f8b",
+      "size": 116,
+      "lastModified": "2026-10-01T10:47:10.789Z"
+    },
+    "events/evil_nun_1.json": {
+      "hash": "dbdf5313744a0085e6c8a904a43ab10a",
+      "size": 116,
+      "lastModified": "2026-10-01T10:47:11.336Z"
+    },
+    "events/evil_nun_2.json": {
+      "hash": "635220e20971821ae10e4d4c15e52e97",
+      "size": 116,
+      "lastModified": "2026-10-01T10:47:11.853Z"
+    },
+    "events/evil_nun_rush.json": {
+      "hash": "2112ddc0c35f7334d20a1d0fe711f191",
+      "size": 119,
+      "lastModified": "2026-10-01T10:47:12.374Z"
+    },
+    "events/horror_brawl.json": {
+      "hash": "c75557977a2fd5de4975b37867e8e0db",
+      "size": 118,
+      "lastModified": "2026-10-01T10:47:13.004Z"
+    },
+    "events/ice_scream_1.json": {
+      "hash": "64b51c728c40f56f62fb2e17846f773a",
+      "size": 118,
+      "lastModified": "2026-11-02T13:03:48.420Z"
+    },
+    "events/ice_scream_2.json": {
+      "hash": "049a6c58ac3c1ac5bc7488d845d2c555",
+      "size": 118,
+      "lastModified": "2026-11-02T13:03:49.489Z"
+    },
+    "events/ice_scream_3.json": {
+      "hash": "2c95f3b4322f49bd50c75bd0137f97b4",
+      "size": 118,
+      "lastModified": "2026-11-02T13:03:50.063Z"
+    },
+    "events/ice_scream_4.json": {
+      "hash": "8f2ae8085b5083f4cce6aeaea7b6686d",
+      "size": 118,
+      "lastModified": "2026-10-01T10:47:16.043Z"
+    },
+    "events/ice_scream_5.json": {
+      "hash": "7a02e6e75e1f560250997155775ed57a",
+      "size": 118,
+      "lastModified": "2026-10-01T10:47:16.932Z"
+    },
+    "events/ice_scream_6.json": {
+      "hash": "8d2198bfa9fee759860f3bb445441433",
+      "size": 118,
+      "lastModified": "2026-10-01T10:47:17.420Z"
+    },
+    "events/ice_scream_7.json": {
+      "hash": "7ac5834d4f7c3e4e0e96b7b71db6607e",
+      "size": 118,
+      "lastModified": "2026-10-01T10:47:18.024Z"
+    },
+    "events/ice_scream_8.json": {
+      "hash": "acee3d53bfaee35c7a4bd0104256ba4b",
+      "size": 118,
+      "lastModified": "2026-10-01T10:47:18.473Z"
+    },
+    "events/ice_scream_friends.json": {
+      "hash": "50da275d67d728d1173f08d73f6cc81e",
+      "size": 124,
+      "lastModified": "2026-10-01T10:47:18.995Z"
+    },
+    "events/ice_scream_tycoon.json": {
+      "hash": "cc38219018856a21c6614cc71fff62fe",
+      "size": 123,
+      "lastModified": "2026-10-01T10:47:19.695Z"
+    },
+    "events/ice_scream_united.json": {
+      "hash": "562286f581792f6b8bf5dbc5b24e5628",
+      "size": 123,
+      "lastModified": "2026-10-01T10:47:20.648Z"
+    },
+    "events/keplerians_network.json": {
+      "hash": "000ea0afbb9aab1fc4fd77f3de5e5de8",
+      "size": 124,
+      "lastModified": "2026-10-01T10:47:21.052Z"
+    },
+    "events/mr_meat_1.json": {
+      "hash": "dbf8de36d5eef862bad79b8b51806f4e",
+      "size": 115,
+      "lastModified": "2026-11-02T13:03:50.644Z"
+    },
+    "events/mr_meat_2.json": {
+      "hash": "2ed34c07461a66aa415fddf85451ace0",
+      "size": 115,
+      "lastModified": "2026-10-01T10:47:22.546Z"
+    },
+    "system/item-categories.json": {
+      "hash": "327cd99a6675a9001de5f49ae4def8f0",
+      "size": 3217,
+      "lastModified": "2026-10-23T09:22:20.914Z"
+    },
+    "store/sobres.json": {
+      "hash": "42baef2b6395721beeeb9820a2052773",
+      "size": 268572,
+      "lastModified": "2026-12-24T14:35:29.000Z"
+    },
+    "home/evil_nun_1.json": {
+      "hash": "c76788eec2646147ab2469932112e130",
+      "size": 1366,
+      "lastModified": "2026-11-26T18:55:55.197Z"
+    },
+    "home/evil_nun_2.json": {
+      "hash": "32cb47cbf03928b437be2f66b0d8c99c",
+      "size": 1366,
+      "lastModified": "2026-11-26T18:55:55.260Z"
+    },
+    "home/evil_nun_rush.json": {
+      "hash": "e26eb9f5768e43bcac5c7b4a2ce693f0",
+      "size": 1369,
+      "lastModified": "2026-11-26T18:55:55.323Z"
+    },
+    "home/horror_brawl.json": {
+      "hash": "abe9af7be3bbd9e9ec63eebed5d98d62",
+      "size": 1368,
+      "lastModified": "2026-11-26T18:55:55.383Z"
+    },
+    "home/ice_scream_1.json": {
+      "hash": "a82a7a64804a2bc8b2e3bfbcf2343b1a",
+      "size": 1368,
+      "lastModified": "2026-11-26T18:55:55.438Z"
+    },
+    "home/ice_scream_2.json": {
+      "hash": "62f572ca2547db3b2b644d4483d6e39f",
+      "size": 1368,
+      "lastModified": "2026-11-26T18:55:55.506Z"
+    },
+    "home/ice_scream_3.json": {
+      "hash": "fbe6b325f3524c064f151705d1d0e330",
+      "size": 1368,
+      "lastModified": "2026-11-26T18:55:55.571Z"
+    },
+    "home/ice_scream_4.json": {
+      "hash": "e496031332984ab578573f5502c105ab",
+      "size": 1368,
+      "lastModified": "2026-11-26T18:55:55.647Z"
+    },
+    "home/ice_scream_5.json": {
+      "hash": "5e3befc45f74808be9d5f3cf54491483",
+      "size": 1368,
+      "lastModified": "2026-11-26T18:55:55.722Z"
+    },
+    "home/ice_scream_6.json": {
+      "hash": "5495783c79cb4cc5b3a35456d3e523c5",
+      "size": 1368,
+      "lastModified": "2026-11-26T18:55:55.784Z"
+    },
+    "home/ice_scream_7.json": {
+      "hash": "83a87ddcb1df242d767e0803efc53c06",
+      "size": 1368,
+      "lastModified": "2026-11-26T18:55:55.837Z"
+    },
+    "home/ice_scream_8.json": {
+      "hash": "c00cebea3d0a97bbaff692b025851177",
+      "size": 1368,
+      "lastModified": "2026-11-26T18:55:55.906Z"
+    },
+    "home/ice_scream_friends.json": {
+      "hash": "2c96499d7bcb4d452b9c54b11550628f",
+      "size": 1374,
+      "lastModified": "2026-11-26T18:55:55.985Z"
+    },
+    "home/ice_scream_tycoon.json": {
+      "hash": "38e7048729c016dbf067b7e21bb93531",
+      "size": 1373,
+      "lastModified": "2026-11-26T18:55:56.049Z"
+    },
+    "home/ice_scream_united.json": {
+      "hash": "e75a5229349bc65209164cae71d15214",
+      "size": 1110,
+      "lastModified": "2026-11-17T21:00:27.995Z"
+    },
+    "home/keplerians_network.json": {
+      "hash": "6ed4abf02cdc88c03f4b6a3cd28d2260",
+      "size": 1374,
+      "lastModified": "2026-11-26T18:55:56.171Z"
+    },
+    "home/mr_meat_1.json": {
+      "hash": "b11f42c6c50759f77305f29b35098808",
+      "size": 1365,
+      "lastModified": "2026-11-26T18:55:56.237Z"
+    },
+    "home/mr_meat_2.json": {
+      "hash": "0e2d4a92f0b5e1049fa113d0e26eab3a",
+      "size": 1365,
+      "lastModified": "2026-11-26T18:55:56.332Z"
+    },
+    "home/refugio.json": {
+      "hash": "25c4aee227845ea3521c8df2fbe9c19c",
+      "size": 112,
+      "lastModified": "2026-11-17T21:00:36.377Z"
+    },
+    "store/skin_packs_android.json": {
+      "hash": "2eabdef6d04b00b8ee8503cd2303448d",
+      "size": 42195,
+      "lastModified": "2026-12-25T17:19:53.732Z"
+    },
+    "store/skin_packs_ios.json": {
+      "hash": "716f3a5ee4976a0b1532f4dd71860468",
+      "size": 42214,
+      "lastModified": "2026-12-25T17:20:16.046Z"
+    }
+  },
+  "generated": "2027-01-01T11:42:42.518Z"
+}

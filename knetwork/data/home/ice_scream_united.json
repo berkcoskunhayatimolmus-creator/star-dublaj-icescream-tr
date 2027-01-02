@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-17T21:00:27.161Z",
+  "game_code": "ice_scream_united",
+  "cards": [
+    {
+      "id": "card:isu_jugar",
+      "type": "continue_story",
+      "slot": "side",
+      "priority": 95,
+      "content": {
+        "title_key": "isu:home.play_title",
+        "subtitle_key": "",
+        "badge_key": "",
+        "cta_key": "isu:home.play_cta",
+        "image": "store_items/backgrounds/ISU_PublicMatch_Background.jpg",
+        "icon": "",
+        "countdown_to": "",
+        "progress": {
+          "value": 0,
+          "max": 0
+        },
+        "game_logo": "data/games/logos/ISU_Logo.png",
+        "text": {}
+      },
+      "action": {
+        "kind": "navigate",
+        "target": "stories",
+        "params": {
+          "section": "jugar"
+        }
+      },
+      "rules": {
+        "starts_at": "",
+        "ends_at": "",
+        "platforms": [],
+        "min_version": "",
+        "audience": [],
+        "dismissable": false,
+        "max_shows": 0,
+        "cooldown_hours": 0
+      },
+      "track": {
+        "campaign": "isu_jugar"
+      }
+    }
+  ]
+}

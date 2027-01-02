@@ -1,0 +1,381 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2025-11-15T17:59:30.341Z",
+  "medals": [
+    {
+      "group": "challenge_accepted",
+      "name": "Challenge Accepted",
+      "name_key": "medals:challenge_accepted.name",
+      "description": "Complete 1 hard difficulty story",
+      "description_key": "medals:challenge_accepted.description",
+      "sort_order": 19,
+      "medals": {
+        "bronze": {
+          "id": "147",
+          "image_url": "store_items/medals/tinted/Challenge_Accepted_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "148",
+          "image_url": "store_items/medals/tinted/Challenge_Accepted_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "149",
+          "image_url": "store_items/medals/tinted/Challenge_Accepted_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "collector",
+      "name": "Collector",
+      "name_key": "medals:collector.name",
+      "description": "Collect 100 coins",
+      "description_key": "medals:collector.description",
+      "sort_order": 10,
+      "medals": {
+        "bronze": {
+          "id": "138",
+          "image_url": "store_items/medals/tinted/Collector_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "139",
+          "image_url": "store_items/medals/tinted/Collector_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "140",
+          "image_url": "store_items/medals/tinted/Collector_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "completionist",
+      "name": "Completionist",
+      "name_key": "medals:completionist.name",
+      "description": "Complete 100% of one game",
+      "description_key": "medals:completionist.description",
+      "sort_order": 40,
+      "medals": {
+        "bronze": {
+          "id": "168",
+          "image_url": "store_items/medals/tinted/Completionist_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "169",
+          "image_url": "store_items/medals/tinted/Completionist_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "170",
+          "image_url": "store_items/medals/tinted/Completionist_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "daily_dedication",
+      "name": "Daily Dedication",
+      "name_key": "medals:daily_dedication.name",
+      "description": "Login 7 days in a row",
+      "description_key": "medals:daily_dedication.description",
+      "sort_order": 16,
+      "medals": {
+        "bronze": {
+          "id": "144",
+          "image_url": "store_items/medals/tinted/Daily_Dedication_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "145",
+          "image_url": "store_items/medals/tinted/Daily_Dedication_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "146",
+          "image_url": "store_items/medals/tinted/Daily_Dedication_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "explorer",
+      "name": "Explorer",
+      "name_key": "medals:explorer.name",
+      "description": "Discover 5 secrets",
+      "description_key": "medals:explorer.description",
+      "sort_order": 28,
+      "medals": {
+        "bronze": {
+          "id": "156",
+          "image_url": "store_items/medals/tinted/Explorer_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "157",
+          "image_url": "store_items/medals/tinted/Explorer_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "158",
+          "image_url": "store_items/medals/tinted/Explorer_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "first_steps",
+      "name": "First Steps",
+      "name_key": "medals:first_steps.name",
+      "description": "Complete your first mission",
+      "description_key": "medals:first_steps.description",
+      "sort_order": 1,
+      "medals": {
+        "bronze": {
+          "id": "129",
+          "image_url": "store_items/medals/tinted/First_Steps_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "130",
+          "image_url": "store_items/medals/tinted/First_Steps_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "131",
+          "image_url": "store_items/medals/tinted/First_Steps_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "legend",
+      "name": "Legend",
+      "name_key": "medals:legend.name",
+      "description": "Reach level 10",
+      "description_key": "medals:legend.description",
+      "sort_order": 43,
+      "medals": {
+        "bronze": {
+          "id": "171",
+          "image_url": "store_items/medals/tinted/Legend_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "172",
+          "image_url": "store_items/medals/tinted/Legend_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "173",
+          "image_url": "store_items/medals/tinted/Legend_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "lucky_streak",
+      "name": "Lucky Streak",
+      "name_key": "medals:lucky_streak.name",
+      "description": "Win 3 games in a row",
+      "description_key": "medals:lucky_streak.description",
+      "sort_order": 34,
+      "medals": {
+        "bronze": {
+          "id": "162",
+          "image_url": "store_items/medals/tinted/Lucky_Streak_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "163",
+          "image_url": "store_items/medals/tinted/Lucky_Streak_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "164",
+          "image_url": "store_items/medals/tinted/Lucky_Streak_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "perfect_run",
+      "name": "Perfect Run",
+      "name_key": "medals:perfect_run.name",
+      "description": "Complete a story without hints",
+      "description_key": "medals:perfect_run.description",
+      "sort_order": 22,
+      "medals": {
+        "bronze": {
+          "id": "150",
+          "image_url": "store_items/medals/tinted/Perfect_Run_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "151",
+          "image_url": "store_items/medals/tinted/Perfect_Run_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "152",
+          "image_url": "store_items/medals/tinted/Perfect_Run_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "puzzle_solver",
+      "name": "Puzzle Solver",
+      "name_key": "medals:puzzle_solver.name",
+      "description": "Solve 10 puzzles",
+      "description_key": "medals:puzzle_solver.description",
+      "sort_order": 37,
+      "medals": {
+        "bronze": {
+          "id": "165",
+          "image_url": "store_items/medals/tinted/Puzzle_Solver_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "166",
+          "image_url": "store_items/medals/tinted/Puzzle_Solver_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "167",
+          "image_url": "store_items/medals/tinted/Puzzle_Solver_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "social_butterfly",
+      "name": "Social Butterfly",
+      "name_key": "medals:social_butterfly.name",
+      "description": "Share 1 achievement",
+      "description_key": "medals:social_butterfly.description",
+      "sort_order": 13,
+      "medals": {
+        "bronze": {
+          "id": "141",
+          "image_url": "store_items/medals/tinted/Social_Butterfly_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "142",
+          "image_url": "store_items/medals/tinted/Social_Butterfly_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "143",
+          "image_url": "store_items/medals/tinted/Social_Butterfly_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "speedrunner",
+      "name": "Speed Runner",
+      "name_key": "medals:speed_runner.name",
+      "description": "Complete a story in under 2 hours",
+      "description_key": "medals:speed_runner.description",
+      "sort_order": 7,
+      "medals": {
+        "bronze": {
+          "id": "135",
+          "image_url": "store_items/medals/tinted/SpeedRunner_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "136",
+          "image_url": "store_items/medals/tinted/SpeedRunner_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "137",
+          "image_url": "store_items/medals/tinted/SpeedRunner_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "story_master",
+      "name": "Story Master",
+      "name_key": "medals:story_master.name",
+      "description": "Complete 1 story",
+      "description_key": "medals:story_master.description",
+      "sort_order": 4,
+      "medals": {
+        "bronze": {
+          "id": "132",
+          "image_url": "store_items/medals/tinted/Story_Master_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "133",
+          "image_url": "store_items/medals/tinted/Story_Master_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "134",
+          "image_url": "store_items/medals/tinted/Story_Master_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "team_player",
+      "name": "Team Player",
+      "name_key": "medals:team_player.name",
+      "description": "Complete 1 multiplayer story",
+      "description_key": "medals:team_player.description",
+      "sort_order": 25,
+      "medals": {
+        "bronze": {
+          "id": "153",
+          "image_url": "store_items/medals/tinted/Team_Player_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "154",
+          "image_url": "store_items/medals/tinted/Team_Player_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "155",
+          "image_url": "store_items/medals/tinted/Team_Player_gold.webp",
+          "level": 3
+        }
+      }
+    },
+    {
+      "group": "time_master",
+      "name": "Time Master",
+      "name_key": "medals:time_master.name",
+      "description": "Play for 10 hours total",
+      "description_key": "medals:time_master.description",
+      "sort_order": 31,
+      "medals": {
+        "bronze": {
+          "id": "159",
+          "image_url": "store_items/medals/tinted/Time_Master_bronze.webp",
+          "level": 1
+        },
+        "silver": {
+          "id": "160",
+          "image_url": "store_items/medals/tinted/Time_Master_silver.webp",
+          "level": 2
+        },
+        "gold": {
+          "id": "161",
+          "image_url": "store_items/medals/tinted/Time_Master_gold.webp",
+          "level": 3
+        }
+      }
+    }
+  ]
+}

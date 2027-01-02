@@ -1,0 +1,198 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2025-08-23T17:08:01.166Z",
+  "missions": [
+    {
+      "id": "08eae44e-1682-453c-87d8-b8a0dfbf8f6a",
+      "code": "daily_defeat_5",
+      "title_key": "mission.daily.defeat_5.title",
+      "description_key": "mission.daily.defeat_5.desc",
+      "action_code": "enemy_defeated",
+      "action_conditions": null,
+      "target_value": 5,
+      "isActive": true,
+      "createdAt": "2025-08-18T14:54:19.463Z",
+      "updatedAt": "2025-08-18T14:54:19.465Z",
+      "rewards": [
+        {
+          "type": "currency",
+          "amount": 400,
+          "data": {},
+          "currency": {
+            "name": "KPoints",
+            "code": "KP"
+          },
+          "item": null
+        }
+      ]
+    },
+    {
+      "id": "b3675259-7961-4ed5-b2f6-3989baf9bb25",
+      "code": "daily_escape_2",
+      "title_key": "mission.daily.escape_2.title",
+      "description_key": "mission.daily.escape_2.desc",
+      "action_code": "escape_from_villain",
+      "action_conditions": null,
+      "target_value": 2,
+      "isActive": true,
+      "createdAt": "2025-08-18T14:54:19.463Z",
+      "updatedAt": "2025-08-18T14:54:19.465Z",
+      "rewards": [
+        {
+          "type": "currency",
+          "amount": 300,
+          "data": {},
+          "currency": {
+            "name": "KPoints",
+            "code": "KP"
+          },
+          "item": null
+        }
+      ]
+    },
+    {
+      "id": "0d8e07c3-320f-4bfc-bb44-65f0516de313",
+      "code": "daily_headshot_3",
+      "title_key": "mission.daily.headshot_3.title",
+      "description_key": "mission.daily.headshot_3.desc",
+      "action_code": "enemy_hit_head",
+      "action_conditions": null,
+      "target_value": 3,
+      "isActive": true,
+      "createdAt": "2025-08-18T14:54:19.463Z",
+      "updatedAt": "2025-08-18T14:54:19.465Z",
+      "rewards": [
+        {
+          "type": "currency",
+          "amount": 400,
+          "data": {},
+          "currency": {
+            "name": "KPoints",
+            "code": "KP"
+          },
+          "item": null
+        }
+      ]
+    },
+    {
+      "id": "71ce14a5-cfc0-4e32-a229-d8cc64075601",
+      "code": "daily_login",
+      "title_key": "mission.daily.login.title",
+      "description_key": "mission.daily.login.desc",
+      "action_code": "login",
+      "action_conditions": null,
+      "target_value": 1,
+      "isActive": true,
+      "createdAt": "2025-08-18T14:54:19.463Z",
+      "updatedAt": "2025-08-18T14:54:19.465Z",
+      "rewards": [
+        {
+          "type": "currency",
+          "amount": 200,
+          "data": {},
+          "currency": {
+            "name": "KPoints",
+            "code": "KP"
+          },
+          "item": null
+        }
+      ]
+    },
+    {
+      "id": "bb9d1ef1-9782-4160-af44-3a34b6f0b593",
+      "code": "daily_shoot_10",
+      "title_key": "mission.daily.shoot_10.title",
+      "description_key": "mission.daily.shoot_10.desc",
+      "action_code": "shot_fired",
+      "action_conditions": null,
+      "target_value": 10,
+      "isActive": true,
+      "createdAt": "2025-08-18T14:54:19.463Z",
+      "updatedAt": "2025-08-18T14:54:19.465Z",
+      "rewards": [
+        {
+          "type": "currency",
+          "amount": 400,
+          "data": {},
+          "currency": {
+            "name": "KPoints",
+            "code": "KP"
+          },
+          "item": null
+        }
+      ]
+    },
+    {
+      "id": "d4b2779e-d310-4e08-b074-068e2631b3bd",
+      "code": "daily_stun_3",
+      "title_key": "mission.daily.stun_3.title",
+      "description_key": "mission.daily.stun_3.desc",
+      "action_code": "enemy_stunned",
+      "action_conditions": null,
+      "target_value": 3,
+      "isActive": true,
+      "createdAt": "2025-08-18T14:54:19.463Z",
+      "updatedAt": "2025-08-18T14:54:19.465Z",
+      "rewards": [
+        {
+          "type": "currency",
+          "amount": 300,
+          "data": {},
+          "currency": {
+            "name": "KPoints",
+            "code": "KP"
+          },
+          "item": null
+        }
+      ]
+    },
+    {
+      "id": "99ca826b-60ba-433c-972a-521b24299ddc",
+      "code": "daily_trap_5",
+      "title_key": "mission.daily.trap_5.title",
+      "description_key": "mission.daily.trap_5.desc",
+      "action_code": "trap_placed",
+      "action_conditions": null,
+      "target_value": 5,
+      "isActive": true,
+      "createdAt": "2025-08-18T14:54:19.463Z",
+      "updatedAt": "2025-08-18T14:54:19.465Z",
+      "rewards": [
+        {
+          "type": "currency",
+          "amount": 300,
+          "data": {},
+          "currency": {
+            "name": "KPoints",
+            "code": "KP"
+          },
+          "item": null
+        }
+      ]
+    },
+    {
+      "id": "b822f6a7-ea34-4056-84fc-4ce97ad7e095",
+      "code": "daily_walk_500",
+      "title_key": "mission.daily.walk_500.title",
+      "description_key": "mission.daily.walk_500.desc",
+      "action_code": "distance_walked",
+      "action_conditions": null,
+      "target_value": 500,
+      "isActive": true,
+      "createdAt": "2025-08-18T14:54:19.463Z",
+      "updatedAt": "2025-08-18T14:54:19.465Z",
+      "rewards": [
+        {
+          "type": "currency",
+          "amount": 200,
+          "data": {},
+          "currency": {
+            "name": "KPoints",
+            "code": "KP"
+          },
+          "item": null
+        }
+      ]
+    }
+  ]
+}

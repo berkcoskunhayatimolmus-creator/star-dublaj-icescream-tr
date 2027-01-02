@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-17T21:00:00.266Z",
+  "game_code": "horror_brawl",
+  "cards": [
+    {
+      "id": "card:isu_lanzamiento",
+      "type": "announcement",
+      "slot": "notice",
+      "priority": 90,
+      "content": {
+        "title_key": "home:isu_launch.title",
+        "subtitle_key": "home:isu_launch.subtitle",
+        "badge_key": "",
+        "cta_key": "common:KN_Link_GetGame",
+        "image": "",
+        "icon": "game_icons/ISUnited_Icon_256.png",
+        "countdown_to": "",
+        "progress": {
+          "value": 0,
+          "max": 0
+        },
+        "level": "info",
+        "style": {
+          "accent": "#14A435",
+          "background": [
+            "#1a0f2e",
+            "#2d1b4e",
+            "#0e5a5c"
+          ]
+        },
+        "game_code": "ice_scream_united",
+        "game_logo": "data/games/logos/ISU_Logo.png",
+        "text": {}
+      },
+      "action": {
+        "kind": "store_page",
+        "target": "",
+        "params": {
+          "game_code": "ice_scream_united"
+        }
+      },
+      "rules": {
+        "starts_at": "",
+        "ends_at": "",
+        "platforms": [],
+        "min_version": "",
+        "audience": [],
+        "dismissable": true,
+        "max_shows": 0,
+        "cooldown_hours": 0
+      },
+      "track": {
+        "campaign": "isu_lanzamiento"
+      }
+    }
+  ]
+}

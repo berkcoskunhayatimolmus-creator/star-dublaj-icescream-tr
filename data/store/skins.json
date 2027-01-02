@@ -1,0 +1,6076 @@
+{
+  "version": "1",
+  "lastUpdated": "2026-12-17T13:33:53.837Z",
+  "items": [
+    {
+      "id": 278,
+      "public_id": null,
+      "name": "Rod",
+      "name_key": "skins:items.rod_base",
+      "image_url": "store_items/RENDERS-skins/RodDefault.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": null,
+      "slot_id": "Rod",
+      "skin_id": "Base",
+      "character_code": "rod",
+      "price": 0,
+      "purchase_type": "in_game",
+      "currency_type_id": null,
+      "sort_order": 0,
+      "is_default": true,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ],
+      "character_icon_url": "icons/skins_store_icons_white/KN_SkinsRod.png"
+    },
+    {
+      "id": 424,
+      "public_id": null,
+      "name": "Mr. Meat",
+      "name_key": "skins:items.mrmeat_base",
+      "image_url": "store_items/RENDERS-skins/MrMeat1.png?v=1788265016000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": null,
+      "slot_id": "MrMeat",
+      "skin_id": "Base",
+      "character_code": "mrmeat",
+      "price": 0,
+      "purchase_type": "in_game",
+      "currency_type_id": null,
+      "sort_order": 0,
+      "is_default": true,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "mr_meat_1"
+      ],
+      "character_icon_url": "icons/skins_store_icons_white/KN_SkinsMrMeat.png?v=1788261575000"
+    },
+    {
+      "id": 655,
+      "public_id": "skin.evilnun.sister-madeline",
+      "name": "Sister Madeline",
+      "name_key": "skins:items.evilnun_base",
+      "image_url": "store_items/RENDERS-skins/EvilNun1.png?v=1794911270654",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": null,
+      "slot_id": "EvilNun",
+      "skin_id": "Base",
+      "character_code": "evilnun",
+      "price": 0,
+      "purchase_type": "in_game",
+      "currency_type_id": null,
+      "sort_order": 0,
+      "is_default": true,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "evil_nun_1"
+      ],
+      "character_icon_url": "icons/skins_store_icons_white/KN_SkinsEvilNun.png"
+    },
+    {
+      "id": 279,
+      "public_id": "villain.rod.rod-pijama",
+      "name": "Rod Pijama",
+      "name_key": "skins:items.rod_pijama",
+      "image_url": "store_items/RENDERS-skins/RodPijama.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "uncommon",
+      "slot_id": "Rod",
+      "skin_id": "Pijama",
+      "character_code": "rod",
+      "price": 150,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 1,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 425,
+      "public_id": "villain.mr-meat.mr-meat-presidiario",
+      "name": "Mr. Meat Presidiario",
+      "name_key": "skins:items.mrmeat_mrmeat2",
+      "image_url": "store_items/RENDERS-skins/MrMeat2.png?v=1788179465000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "MrMeat",
+      "skin_id": "MrMeat2",
+      "character_code": "mrmeat",
+      "price": 1000,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 1,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "mr_meat_1"
+      ]
+    },
+    {
+      "id": 656,
+      "public_id": "skin.evilnun.madeline-joven",
+      "name": "Madeline joven",
+      "name_key": "skins:items.evilnun_young",
+      "image_url": "store_items/RENDERS-skins/EvilNunYoung.png?v=1794911270654",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "uncommon",
+      "slot_id": "EvilNun",
+      "skin_id": "Young",
+      "character_code": "evilnun",
+      "price": 150,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 1,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "evil_nun_1"
+      ]
+    },
+    {
+      "id": 281,
+      "public_id": "villain.rod.rod-coffee",
+      "name": "Rod Coffee",
+      "name_key": "skins:items.rod_coffee",
+      "image_url": "store_items/RENDERS-skins/RodCafetero.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "uncommon",
+      "slot_id": "Rod",
+      "skin_id": "Coffee",
+      "character_code": "rod",
+      "price": 150,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 2,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 482,
+      "public_id": "villain.mr-meat.mr-hallowmeat",
+      "name": "Mr. Hallowmeat",
+      "name_key": "skins:items.mrmeat_hallowmeat",
+      "image_url": "store_items/RENDERS-skins/HallowMeat.png?v=1790332073766",
+      "item_type": "character_skin",
+      "rarity": "epic",
+      "card_rarity": "legendary",
+      "slot_id": "MrMeat",
+      "skin_id": "Hallowmeat",
+      "character_code": "mrmeat",
+      "price": 750,
+      "purchase_type": "real_money",
+      "currency_type_id": 2,
+      "sort_order": 2,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5140"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5141"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "mr_meat_1"
+      ],
+      "skus": [
+        {
+          "package_name": "com.keplerians.evilnun",
+          "platform": "android",
+          "product_id": "com.evilnun.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream",
+          "platform": "android",
+          "product_id": "com.icescream.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream",
+          "platform": "ios",
+          "product_id": "com.icescream.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescreamtwo",
+          "platform": "android",
+          "product_id": "com.icescreamtwo.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescreamtwo",
+          "platform": "ios",
+          "product_id": "com.icescreamtwo.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream4",
+          "platform": "android",
+          "product_id": "com.icescream4.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream4",
+          "platform": "ios",
+          "product_id": "com.icescream4.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.kalipsogames.psychopathhunt",
+          "platform": "android",
+          "product_id": "com.mrmeat.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.psychopathhunt",
+          "platform": "ios",
+          "product_id": "com.mrmeat.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescreamunited",
+          "platform": "android",
+          "product_id": "com.icescreamunited.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream.united",
+          "platform": "ios",
+          "product_id": "com.icescreamunited.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream3",
+          "platform": "android",
+          "product_id": "com.icescream3.skin_mm_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream3",
+          "platform": "ios",
+          "product_id": "com.icescream3.skin_mm_01_hw_26"
+        }
+      ]
+    },
+    {
+      "id": 657,
+      "public_id": "skin.evilnun.reina-madeline",
+      "name": "Reina Madeline",
+      "name_key": "skins:items.evilnun_queen",
+      "image_url": "store_items/RENDERS-skins/EvilNunQueen.png?v=1794911270654",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "EvilNun",
+      "skin_id": "Queen",
+      "character_code": "evilnun",
+      "price": 500,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 2,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "evil_nun_1"
+      ]
+    },
+    {
+      "id": 658,
+      "public_id": "skin.evilnun.robo-madeline",
+      "name": "Robo-Madeline",
+      "name_key": "skins:items.evilnun_robot",
+      "image_url": "store_items/RENDERS-skins/EvilNunRobot.png?v=1794911270654",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "EvilNun",
+      "skin_id": "Robot",
+      "character_code": "evilnun",
+      "price": 1000,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 3,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "evil_nun_1"
+      ]
+    },
+    {
+      "id": 280,
+      "public_id": "villain.rod.rod-frost",
+      "name": "Rod Frost",
+      "name_key": "skins:items.rod_frost",
+      "image_url": "store_items/RENDERS-skins/RodFrost.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "Rod",
+      "skin_id": "Frost",
+      "character_code": "rod",
+      "price": 1000,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 4,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 659,
+      "public_id": "skin.evilnun.caballera-madeline",
+      "name": "Caballera Madeline",
+      "name_key": "skins:items.evilnun_knight",
+      "image_url": "store_items/RENDERS-skins/EvilNunKnight.png?v=1794911270654",
+      "item_type": "character_skin",
+      "rarity": "epic",
+      "card_rarity": "legendary",
+      "slot_id": "EvilNun",
+      "skin_id": "Knight",
+      "character_code": "evilnun",
+      "price": 1500,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 4,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "evil_nun_1"
+      ]
+    },
+    {
+      "id": 284,
+      "public_id": "villain.rod.rod-olantern",
+      "name": "Rod OLantern",
+      "name_key": "skins:items.rod_olantern",
+      "image_url": "store_items/RENDERS-skins/RodLantern.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "Rod",
+      "skin_id": "OLantern",
+      "character_code": "rod",
+      "price": 500,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 5,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 660,
+      "public_id": "skin.evilnun.madeline-remasterizada",
+      "name": "Madeline remasterizada",
+      "name_key": "skins:items.evilnun_remaster",
+      "image_url": "store_items/RENDERS-skins/EvilNunRemaster.png?v=1794911270654",
+      "item_type": "character_skin",
+      "rarity": "epic",
+      "card_rarity": "legendary",
+      "slot_id": "EvilNun",
+      "skin_id": "Remaster",
+      "character_code": "evilnun",
+      "price": 1500,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 5,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "evil_nun_1"
+      ]
+    },
+    {
+      "id": 282,
+      "public_id": "villain.rod.rod-nightmare",
+      "name": "Rod Nightmare",
+      "name_key": "skins:items.rod_nightmare",
+      "image_url": "store_items/RENDERS-skins/RodNightmare.png?v=1787511516000",
+      "item_type": "character_skin",
+      "rarity": "epic",
+      "card_rarity": "legendary",
+      "slot_id": "Rod",
+      "skin_id": "Nightmare",
+      "character_code": "rod",
+      "price": 1500,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 6,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 483,
+      "public_id": "villain.rod.demonio-helado-de-halloween",
+      "name": "Demonio helado de Halloween",
+      "name_key": "skins:items.rod_icedemon",
+      "image_url": "store_items/RENDERS-skins/RodKnight.png?v=1790334156522",
+      "item_type": "character_skin",
+      "rarity": "epic",
+      "card_rarity": "legendary",
+      "slot_id": "Rod",
+      "skin_id": "IceDemon",
+      "character_code": "rod",
+      "price": 750,
+      "purchase_type": "real_money",
+      "currency_type_id": 2,
+      "sort_order": 7,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5140"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5141"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ],
+      "skus": [
+        {
+          "package_name": "com.keplerians.evilnun",
+          "platform": "android",
+          "product_id": "com.evilnun.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream",
+          "platform": "android",
+          "product_id": "com.icescream.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream",
+          "platform": "ios",
+          "product_id": "com.icescream.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescreamtwo",
+          "platform": "android",
+          "product_id": "com.icescreamtwo.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescreamtwo",
+          "platform": "ios",
+          "product_id": "com.icescreamtwo.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream4",
+          "platform": "android",
+          "product_id": "com.icescream4.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream4",
+          "platform": "ios",
+          "product_id": "com.icescream4.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.kalipsogames.psychopathhunt",
+          "platform": "android",
+          "product_id": "com.mrmeat.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.psychopathhunt",
+          "platform": "ios",
+          "product_id": "com.mrmeat.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescreamunited",
+          "platform": "android",
+          "product_id": "com.icescreamunited.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream.united",
+          "platform": "ios",
+          "product_id": "com.icescreamunited.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream3",
+          "platform": "android",
+          "product_id": "com.icescream3.skin_rod_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream3",
+          "platform": "ios",
+          "product_id": "com.icescream3.skin_rod_01_hw_26"
+        }
+      ]
+    },
+    {
+      "id": 328,
+      "public_id": null,
+      "name": "J.",
+      "name_key": "skins:items.j_default",
+      "image_url": "store_items/RENDERS-skins/JDefault.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": null,
+      "slot_id": "J",
+      "skin_id": "Base",
+      "character_code": "j",
+      "price": 0,
+      "purchase_type": "in_game",
+      "currency_type_id": null,
+      "sort_order": 50,
+      "is_default": true,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ],
+      "character_icon_url": "icons/skins_store_icons_white/KN_SkinsJ.png"
+    },
+    {
+      "id": 329,
+      "public_id": "skin.j.malote",
+      "name": "Malote",
+      "name_key": "skins:items.j_preregister",
+      "image_url": "store_items/RENDERS-skins/JBully.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "uncommon",
+      "slot_id": "J",
+      "skin_id": "PreRegister",
+      "character_code": "j",
+      "price": 150,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 51,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 330,
+      "public_id": "skin.j.super-j",
+      "name": "Súper J.",
+      "name_key": "skins:items.j_base1",
+      "image_url": "store_items/RENDERS-skins/JSuper.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "rare",
+      "slot_id": "J",
+      "skin_id": "Base1",
+      "character_code": "j",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 52,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 331,
+      "public_id": "skin.j.piloto-temerario",
+      "name": "Piloto temerario",
+      "name_key": "skins:items.j_top",
+      "image_url": "store_items/RENDERS-skins/JDaredevil.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "epic",
+      "card_rarity": "legendary",
+      "slot_id": "J",
+      "skin_id": "Top",
+      "character_code": "j",
+      "price": 1200,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 53,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 332,
+      "public_id": "skin.j.j-son-brownhess",
+      "name": "J.Son Brownhess",
+      "name_key": "skins:items.j_spooky",
+      "image_url": "store_items/RENDERS-skins/JJason.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "J",
+      "skin_id": "Spooky",
+      "character_code": "j",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 54,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 333,
+      "public_id": "skin.j.santa-j",
+      "name": "Santa J.",
+      "name_key": "skins:items.j_christmas",
+      "image_url": "store_items/RENDERS-skins/JSanta.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "J",
+      "skin_id": "Christmas",
+      "character_code": "j",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 55,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 334,
+      "public_id": "skin.j.conejota",
+      "name": "Conejota",
+      "name_key": "skins:items.j_easter",
+      "image_url": "store_items/RENDERS-skins/JRabbit.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "J",
+      "skin_id": "Easter",
+      "character_code": "j",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 56,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 335,
+      "public_id": null,
+      "name": "Mike",
+      "name_key": "skins:items.mike_default",
+      "image_url": "store_items/RENDERS-skins/MikeBase.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": null,
+      "slot_id": "Mike",
+      "skin_id": "Base",
+      "character_code": "mike",
+      "price": 0,
+      "purchase_type": "in_game",
+      "currency_type_id": null,
+      "sort_order": 60,
+      "is_default": true,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ],
+      "character_icon_url": "icons/skins_store_icons_white/KN_SkinsMike.png"
+    },
+    {
+      "id": 336,
+      "public_id": "skin.mike.casco-de-la-victoria",
+      "name": "Casco de la victoria",
+      "name_key": "skins:items.mike_preregister",
+      "image_url": "store_items/RENDERS-skins/MikeVictory.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "uncommon",
+      "slot_id": "Mike",
+      "skin_id": "PreRegister",
+      "character_code": "mike",
+      "price": 150,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 61,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 337,
+      "public_id": "skin.mike.mike-enamorado",
+      "name": "Mike enamorado",
+      "name_key": "skins:items.mike_base1",
+      "image_url": "store_items/RENDERS-skins/MikeInLove.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "rare",
+      "slot_id": "Mike",
+      "skin_id": "Base1",
+      "character_code": "mike",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 62,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 338,
+      "public_id": "skin.mike.inventor-loco",
+      "name": "Inventor loco",
+      "name_key": "skins:items.mike_top",
+      "image_url": "store_items/RENDERS-skins/MikeInventor.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "epic",
+      "card_rarity": "legendary",
+      "slot_id": "Mike",
+      "skin_id": "Top",
+      "character_code": "mike",
+      "price": 1200,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 63,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 339,
+      "public_id": "skin.mike.thriller-mike",
+      "name": "Thriller Mike",
+      "name_key": "skins:items.mike_spooky",
+      "image_url": "store_items/RENDERS-skins/MikeThriller.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "Mike",
+      "skin_id": "Spooky",
+      "character_code": "mike",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 64,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 340,
+      "public_id": "skin.mike.ginger-mike",
+      "name": "Ginger Mike",
+      "name_key": "skins:items.mike_christmas",
+      "image_url": "store_items/RENDERS-skins/MikeGinger.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "Mike",
+      "skin_id": "Christmas",
+      "character_code": "mike",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 65,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 341,
+      "public_id": "skin.mike.mikenejo",
+      "name": "Mikenejo",
+      "name_key": "skins:items.mike_easter",
+      "image_url": "store_items/RENDERS-skins/MikeCottonTail.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "Mike",
+      "skin_id": "Easter",
+      "character_code": "mike",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 66,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 342,
+      "public_id": null,
+      "name": "Charlie",
+      "name_key": "skins:items.charlie_default",
+      "image_url": "store_items/RENDERS-skins/Charlie_Base.png?v=1787564954000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": null,
+      "slot_id": "Charlie",
+      "skin_id": "Base",
+      "character_code": "charlie",
+      "price": 0,
+      "purchase_type": "in_game",
+      "currency_type_id": null,
+      "sort_order": 70,
+      "is_default": true,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ],
+      "character_icon_url": "icons/skins_store_icons_white/KN_SkinsCharlie.png"
+    },
+    {
+      "id": 343,
+      "public_id": "skin.charlie.cocinero",
+      "name": "Cocinero",
+      "name_key": "skins:items.charlie_preregister",
+      "image_url": "store_items/RENDERS-skins/Charlie_Chef.png?v=1787564954000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "uncommon",
+      "slot_id": "Charlie",
+      "skin_id": "PreRegister",
+      "character_code": "charlie",
+      "price": 150,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 71,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 344,
+      "public_id": "skin.charlie.runnerpillar",
+      "name": "Runnerpillar",
+      "name_key": "skins:items.charlie_base1",
+      "image_url": "store_items/RENDERS-skins/Charlie_RunnerPillar.png?v=1787564954000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "rare",
+      "slot_id": "Charlie",
+      "skin_id": "Base1",
+      "character_code": "charlie",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 72,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 345,
+      "public_id": "skin.charlie.rey-triunfante",
+      "name": "Rey triunfante",
+      "name_key": "skins:items.charlie_top",
+      "image_url": "store_items/RENDERS-skins/Charlie_King.png?v=1787564954000",
+      "item_type": "character_skin",
+      "rarity": "epic",
+      "card_rarity": "legendary",
+      "slot_id": "Charlie",
+      "skin_id": "Top",
+      "character_code": "charlie",
+      "price": 1200,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 73,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 346,
+      "public_id": "skin.charlie.charlywise",
+      "name": "Charlywise",
+      "name_key": "skins:items.charlie_spooky",
+      "image_url": "store_items/RENDERS-skins/Charlie_Wyse.png?v=1787564954000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "Charlie",
+      "skin_id": "Spooky",
+      "character_code": "charlie",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 74,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 347,
+      "public_id": "skin.charlie.red-nose-charlie",
+      "name": "Red nose Charlie",
+      "name_key": "skins:items.charlie_christmas",
+      "image_url": "store_items/RENDERS-skins/Charlie_RedNose.png?v=1787564954000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "Charlie",
+      "skin_id": "Christmas",
+      "character_code": "charlie",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 75,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 348,
+      "public_id": "skin.charlie.charliebre",
+      "name": "Charliebre",
+      "name_key": "skins:items.charlie_easter",
+      "image_url": "store_items/RENDERS-skins/Charlie_Bunny.png?v=1787564954000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "Charlie",
+      "skin_id": "Easter",
+      "character_code": "charlie",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 76,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 349,
+      "public_id": null,
+      "name": "Lis",
+      "name_key": "skins:items.lis_default",
+      "image_url": "store_items/RENDERS-skins/LisDefault.png?v=1788523453000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": null,
+      "slot_id": "Lis",
+      "skin_id": "Base",
+      "character_code": "lis",
+      "price": 0,
+      "purchase_type": "in_game",
+      "currency_type_id": null,
+      "sort_order": 80,
+      "is_default": true,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ],
+      "character_icon_url": "icons/skins_store_icons_white/KN_SkinsLis.png"
+    },
+    {
+      "id": 350,
+      "public_id": "skin.lis.a-la-mode",
+      "name": "À la mode",
+      "name_key": "skins:items.lis_preregister",
+      "image_url": "store_items/RENDERS-skins/LisLaMode.png?v=1788523453000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "uncommon",
+      "slot_id": "Lis",
+      "skin_id": "PreRegister",
+      "character_code": "lis",
+      "price": 150,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 81,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 351,
+      "public_id": "skin.lis.fan-de-los-hamsteres",
+      "name": "Fan de los hámsteres",
+      "name_key": "skins:items.lis_base1",
+      "image_url": "store_items/RENDERS-skins/LisHamster.png?v=1788523453000",
+      "item_type": "character_skin",
+      "rarity": "common",
+      "card_rarity": "rare",
+      "slot_id": "Lis",
+      "skin_id": "Base1",
+      "character_code": "lis",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 82,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 352,
+      "public_id": "skin.lis.cientifica-de-renombre",
+      "name": "Científica de renombre",
+      "name_key": "skins:items.lis_top",
+      "image_url": "store_items/RENDERS-skins/LisScientist.png?v=1787670266000",
+      "item_type": "character_skin",
+      "rarity": "epic",
+      "card_rarity": "legendary",
+      "slot_id": "Lis",
+      "skin_id": "Top",
+      "character_code": "lis",
+      "price": 1200,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 83,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 353,
+      "public_id": "skin.lis.lisabelle",
+      "name": "Lisabelle",
+      "name_key": "skins:items.lis_spooky",
+      "image_url": "store_items/RENDERS-skins/LisIsabelle.png?v=1788523453000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "Lis",
+      "skin_id": "Spooky",
+      "character_code": "lis",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 84,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 354,
+      "public_id": "skin.lis.elf-lis",
+      "name": "Elf Lis",
+      "name_key": "skins:items.lis_christmas",
+      "image_url": "store_items/RENDERS-skins/LisElf.png?v=1788523453000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "Lis",
+      "skin_id": "Christmas",
+      "character_code": "lis",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 85,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 355,
+      "public_id": "skin.lis.lisbre",
+      "name": "Lisbre",
+      "name_key": "skins:items.lis_easter",
+      "image_url": "store_items/RENDERS-skins/LisBunny.png?v=1787398433000",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "Lis",
+      "skin_id": "Easter",
+      "character_code": "lis",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 86,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united"
+      ]
+    },
+    {
+      "id": 285,
+      "public_id": null,
+      "name": "Trampa de J",
+      "name_key": "skins:items.j_trap_default",
+      "image_url": "store_items/RENDERS-skins/Trap_J_Default.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "common",
+      "card_rarity": null,
+      "slot_id": "J_trap",
+      "skin_id": "J_trap_default",
+      "character_code": null,
+      "price": 0,
+      "purchase_type": "in_game",
+      "currency_type_id": null,
+      "sort_order": 10,
+      "is_default": true,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ],
+      "character_icon_url": "icons/skins_store_icons_white/KN_SkinsTraps.png"
+    },
+    {
+      "id": 287,
+      "public_id": "trap.trampa-de-j-base-1",
+      "name": "Trampa de J Base 1",
+      "name_key": "skins:items.j_trap_base1",
+      "image_url": "store_items/RENDERS-skins/Trap_J_Base.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "J_trap",
+      "skin_id": "J_trap_base_1",
+      "character_code": null,
+      "price": 200,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 11,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 286,
+      "public_id": "trap.trampa-de-j-deluxe",
+      "name": "Trampa de J Deluxe",
+      "name_key": "skins:items.j_trap_top",
+      "image_url": "store_items/RENDERS-skins/Trap_J_Top.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "epic",
+      "card_rarity": "epic",
+      "slot_id": "J_trap",
+      "skin_id": "J_trap_top",
+      "character_code": null,
+      "price": 450,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 12,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 288,
+      "public_id": "trap.trampa-de-j-preregistro",
+      "name": "Trampa de J Preregistro",
+      "name_key": "skins:items.j_trap_preregister",
+      "image_url": "store_items/RENDERS-skins/Trap_J_SkinPreregister.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "uncommon",
+      "slot_id": "J_trap",
+      "skin_id": "J_trap_preregister",
+      "character_code": null,
+      "price": 1000,
+      "purchase_type": "in_game",
+      "currency_type_id": 1,
+      "sort_order": 13,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 289,
+      "public_id": "trap.trampa-de-charlie",
+      "name": "Trampa de Charlie",
+      "name_key": "skins:items.charlie_trap",
+      "image_url": "store_items/RENDERS-skins/Trap_Charlie.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "common",
+      "card_rarity": "common",
+      "slot_id": "J_trap",
+      "skin_id": "Charlie_trap",
+      "character_code": null,
+      "price": 500,
+      "purchase_type": "in_game",
+      "currency_type_id": 1,
+      "sort_order": 20,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 290,
+      "public_id": "trap.trampa-de-charlie-base-1",
+      "name": "Trampa de Charlie Base 1",
+      "name_key": "skins:items.charlie_trap_base1",
+      "image_url": "store_items/RENDERS-skins/Trap_Charlie_Base.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "J_trap",
+      "skin_id": "Charlie_trap_base1",
+      "character_code": null,
+      "price": 200,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 21,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 291,
+      "public_id": "trap.trampa-de-charlie-deluxe",
+      "name": "Trampa de Charlie Deluxe",
+      "name_key": "skins:items.charlie_trap_top",
+      "image_url": "store_items/RENDERS-skins/Trap_Charlie_Top0014.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "epic",
+      "card_rarity": "epic",
+      "slot_id": "J_trap",
+      "skin_id": "Charlie_trap_top",
+      "character_code": null,
+      "price": 450,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 22,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 292,
+      "public_id": "trap.trampa-de-charlie-preregistro",
+      "name": "Trampa de Charlie Preregistro",
+      "name_key": "skins:items.charlie_trap_preregister",
+      "image_url": "store_items/RENDERS-skins/Trap_Charlie_Preregister.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "uncommon",
+      "slot_id": "J_trap",
+      "skin_id": "Charlie_trap_preregister",
+      "character_code": null,
+      "price": 1000,
+      "purchase_type": "in_game",
+      "currency_type_id": 1,
+      "sort_order": 23,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 293,
+      "public_id": "trap.trampa-de-lis",
+      "name": "Trampa de Lis",
+      "name_key": "skins:items.lis_trap",
+      "image_url": "store_items/RENDERS-skins/Trap_Lis.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "common",
+      "card_rarity": "common",
+      "slot_id": "J_trap",
+      "skin_id": "Lis_trap",
+      "character_code": null,
+      "price": 500,
+      "purchase_type": "in_game",
+      "currency_type_id": 1,
+      "sort_order": 30,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 294,
+      "public_id": "trap.trampa-de-lis-base-1",
+      "name": "Trampa de Lis Base 1",
+      "name_key": "skins:items.lis_trap_base1",
+      "image_url": "store_items/RENDERS-skins/Trap_Lis_Base.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "J_trap",
+      "skin_id": "Lis_trap_base1",
+      "character_code": null,
+      "price": 200,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 31,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 295,
+      "public_id": "trap.trampa-de-lis-deluxe",
+      "name": "Trampa de Lis Deluxe",
+      "name_key": "skins:items.lis_trap_top",
+      "image_url": "store_items/RENDERS-skins/Trap_Lis_Top.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "epic",
+      "card_rarity": "epic",
+      "slot_id": "J_trap",
+      "skin_id": "Lis_trap_top",
+      "character_code": null,
+      "price": 450,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 32,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 296,
+      "public_id": "trap.trampa-de-lis-preregistro",
+      "name": "Trampa de Lis Preregistro",
+      "name_key": "skins:items.lis_trap_preregister",
+      "image_url": "store_items/RENDERS-skins/Trap_Lis_Preregister.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "uncommon",
+      "slot_id": "J_trap",
+      "skin_id": "Lis_trap_preregister",
+      "character_code": null,
+      "price": 1000,
+      "purchase_type": "in_game",
+      "currency_type_id": 1,
+      "sort_order": 33,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 297,
+      "public_id": "trap.trampa-de-mike",
+      "name": "Trampa de Mike",
+      "name_key": "skins:items.mike_trap",
+      "image_url": "store_items/RENDERS-skins/Trap_Mike.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "common",
+      "card_rarity": "common",
+      "slot_id": "J_trap",
+      "skin_id": "Mike_trap",
+      "character_code": null,
+      "price": 500,
+      "purchase_type": "in_game",
+      "currency_type_id": 1,
+      "sort_order": 40,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 298,
+      "public_id": "trap.trampa-de-mike-base-1",
+      "name": "Trampa de Mike Base 1",
+      "name_key": "skins:items.mike_trap_base1",
+      "image_url": "store_items/RENDERS-skins/Trap_Mike_Base1.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "J_trap",
+      "skin_id": "Mike_trap_base1",
+      "character_code": null,
+      "price": 200,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 41,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 299,
+      "public_id": "trap.trampa-de-mike-deluxe",
+      "name": "Trampa de Mike Deluxe",
+      "name_key": "skins:items.mike_trap_top",
+      "image_url": "store_items/RENDERS-skins/Trap_Mike_Top.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "epic",
+      "card_rarity": "epic",
+      "slot_id": "J_trap",
+      "skin_id": "Mike_trap_top",
+      "character_code": null,
+      "price": 450,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 42,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 426,
+      "public_id": "trap.bomba-de-botella",
+      "name": "Bomba de botella",
+      "name_key": "skins:items.whisky_trap",
+      "image_url": "store_items/RENDERS-skins/Trap_Whisky.png?v=1788171066000",
+      "item_type": "trap_skin",
+      "rarity": "epic",
+      "card_rarity": "epic",
+      "slot_id": "J_trap",
+      "skin_id": "Whisky_trap",
+      "character_code": null,
+      "price": 450,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 42,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 300,
+      "public_id": "trap.trampa-de-mike-preregistro",
+      "name": "Trampa de Mike Preregistro",
+      "name_key": "skins:items.mike_trap_preregister",
+      "image_url": "store_items/RENDERS-skins/Trap_Mike_Preregister.png?v=1787670266000",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "uncommon",
+      "slot_id": "J_trap",
+      "skin_id": "Mike_trap_preregister",
+      "character_code": null,
+      "price": 1000,
+      "purchase_type": "in_game",
+      "currency_type_id": 1,
+      "sort_order": 43,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 481,
+      "public_id": "trap.conde-calabazula",
+      "name": "Conde Calabázula",
+      "name_key": "skins:items.pumpkula_trap",
+      "image_url": "store_items/RENDERS-skins/Trap_CountPumpkula.png?v=1790332073766",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "legendary",
+      "slot_id": "J_trap",
+      "skin_id": "CountPumpkula_trap",
+      "character_code": null,
+      "price": 300,
+      "purchase_type": "real_money",
+      "currency_type_id": 2,
+      "sort_order": 44,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "ice_scream_1"
+        },
+        {
+          "game_code": "ice_scream_2"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5140"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5141"
+        },
+        {
+          "game_code": "mr_meat_1"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "min_version": "1.4.0"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ],
+      "skus": [
+        {
+          "package_name": "com.keplerians.evilnun",
+          "platform": "android",
+          "product_id": "com.evilnun.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream",
+          "platform": "android",
+          "product_id": "com.icescream.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream",
+          "platform": "ios",
+          "product_id": "com.icescream.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescreamtwo",
+          "platform": "android",
+          "product_id": "com.icescreamtwo.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescreamtwo",
+          "platform": "ios",
+          "product_id": "com.icescreamtwo.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream4",
+          "platform": "android",
+          "product_id": "com.icescream4.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream4",
+          "platform": "ios",
+          "product_id": "com.icescream4.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.kalipsogames.psychopathhunt",
+          "platform": "android",
+          "product_id": "com.mrmeat.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.psychopathhunt",
+          "platform": "ios",
+          "product_id": "com.mrmeat.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescreamunited",
+          "platform": "android",
+          "product_id": "com.icescreamunited.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream.united",
+          "platform": "ios",
+          "product_id": "com.icescreamunited.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream3",
+          "platform": "android",
+          "product_id": "com.icescream3.trap_01_hw_26"
+        },
+        {
+          "package_name": "com.keplerians.icescream3",
+          "platform": "ios",
+          "product_id": "com.icescream3.trap_01_hw_26"
+        }
+      ]
+    },
+    {
+      "id": 662,
+      "public_id": "trap.olla-explosiva",
+      "name": "Olla explosiva",
+      "name_key": "skins:items.olla_trap",
+      "image_url": "store_items/RENDERS-skins/Trap_Olla.png?v=1794824430419",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "J_trap",
+      "skin_id": "Olla_trap",
+      "character_code": null,
+      "price": 450,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 45,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.9.9425",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.9.2",
+          "released_at": "2026-11-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.4611"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.4914"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.3307"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.3305"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5245"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5246"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.1.2903"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.2904"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.4.0"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.0"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "0.9.780"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "0.9.780"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 987,
+      "public_id": "villain.mr-meat.mr-meat-santa",
+      "name": "Mr. Santa",
+      "name_key": "skins:items.mrmeat_santa",
+      "image_url": "store_items/sobres/navidad26_mrmeat_santa_card_v6.png?v=1796983801452",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "legendary",
+      "slot_id": "MrMeat",
+      "skin_id": "Santa",
+      "character_code": "mrmeat",
+      "price": 1200,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 3,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.9625"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.9626"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.4652"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.4964"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.3354"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.3354"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5286"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5286"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.0.5"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.0.5"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.1.2995",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.2994",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "ios"
+          ]
+        }
+      ],
+      "compatible_games": [
+        "mr_meat_1",
+        "mr_meat_2"
+      ]
+    },
+    {
+      "id": 988,
+      "public_id": "villain.mr-meat.mr-meat-carnicero",
+      "name": "Mr. Lumberjack",
+      "name_key": "skins:items.mrmeat_butcher",
+      "image_url": "store_items/sobres/navidad26_mrmeat_lumberjack_card.png?v=1796947378929",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "MrMeat",
+      "skin_id": "Butcher",
+      "character_code": "mrmeat",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 4,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.9625"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.9626"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.4652"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.4964"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.3354"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.3354"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5286"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5286"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.0.5"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.0.5"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.1.2995",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.2994",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "ios"
+          ]
+        }
+      ],
+      "compatible_games": [
+        "mr_meat_1",
+        "mr_meat_2"
+      ]
+    },
+    {
+      "id": 989,
+      "public_id": "skin.evilnun.madeline-krampus",
+      "name": "Sister Krampeline",
+      "name_key": "skins:items.evilnun_krampus",
+      "image_url": "store_items/sobres/navidad26_evilnun_krampus_card_v2.png?v=1796858096163",
+      "item_type": "character_skin",
+      "rarity": "epic",
+      "card_rarity": "epic",
+      "slot_id": "EvilNun",
+      "skin_id": "Krampus",
+      "character_code": "evilnun",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 6,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.9625",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.9626",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.4652"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.4964"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.3354"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.3354"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5286"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5286"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.0.5"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.0.5"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.1.2995"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.2994"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "android"
+          ]
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "ios"
+          ]
+        }
+      ],
+      "compatible_games": [
+        "evil_nun_1"
+      ]
+    },
+    {
+      "id": 990,
+      "public_id": "villain.rod.rod-de-invierno",
+      "name": "Rod Scrooge",
+      "name_key": "skins:items.rod_winter",
+      "image_url": "store_items/sobres/navidad26_rod_winter_card_v3.png?v=1796858095687",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "Rod",
+      "skin_id": "Winter",
+      "character_code": "rod",
+      "price": 600,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 8,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.9625"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.9626"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.4652",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.4964",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.0.5",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.0.5",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.1.2995"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.2994"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "android"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "ios"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 991,
+      "public_id": "skin.j.encapuchado",
+      "name": "J. del futuro",
+      "name_key": "skins:items.j_hooded",
+      "image_url": "store_items/sobres/navidad26_j_hooded_card_v14.png?v=1797072301074",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "J",
+      "skin_id": "Hooded",
+      "character_code": "j",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 57,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.9625"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.9626"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.4652",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.4964",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.0.5",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.0.5",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.1.2995"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.2994"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "android"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "ios"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 994,
+      "public_id": "skin.mike.chico-de-la-gorra",
+      "name": "Mike Dickens",
+      "name_key": "skins:items.mike_wintercap",
+      "image_url": "store_items/sobres/navidad26_mike_wintercap_card_v9.png?v=1796809472080",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "Mike",
+      "skin_id": "WinterCap",
+      "character_code": "mike",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 67,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.9625"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.9626"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.4652",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.4964",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.0.5",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.0.5",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.1.2995"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.2994"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "android"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "ios"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 993,
+      "public_id": "skin.charlie.rey-cascanueces",
+      "name": "Charlie del presente",
+      "name_key": "skins:items.charlie_nutcracker",
+      "image_url": "store_items/sobres/navidad26_charlie_nutcracker_card_v6.png?v=1796758614287",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "Charlie",
+      "skin_id": "Nutcracker",
+      "character_code": "charlie",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 77,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.9625"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.9626"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.4652",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.4964",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.0.5",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.0.5",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.1.2995"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.2994"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "android"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "ios"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 992,
+      "public_id": "skin.lis.hada-lis",
+      "name": "Lis del pasado",
+      "name_key": "skins:items.lis_fairy",
+      "image_url": "store_items/sobres/navidad26_lis_fairy_card_v6.png?v=1796758613161",
+      "item_type": "character_skin",
+      "rarity": "special",
+      "card_rarity": "rare",
+      "slot_id": "Lis",
+      "skin_id": "Fairy",
+      "character_code": "lis",
+      "price": 300,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 87,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.9625"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.9626"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.4652",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.4964",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.0.5",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.0.5",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.1.2995"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.2994"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "android"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "ios"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "ice_scream_4",
+        "ice_scream_united",
+        "ice_scream_8"
+      ]
+    },
+    {
+      "id": 995,
+      "public_id": "trap.bola-bomba",
+      "name": "Christmas bomb",
+      "name_key": "skins:items.j_trap_bauble_trap",
+      "image_url": "store_items/sobres/navidad26_trap_bauble_v2.png?v=1796819016593",
+      "item_type": "trap_skin",
+      "rarity": "special",
+      "card_rarity": "epic",
+      "slot_id": "J_trap",
+      "skin_id": "Bauble_trap",
+      "character_code": null,
+      "price": 450,
+      "purchase_type": "in_game",
+      "currency_type_id": 2,
+      "sort_order": 48,
+      "is_default": false,
+      "hidden": false,
+      "availability": [
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.9625",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "evil_nun_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.9626",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.4652",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.4.4964",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_2",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.3354",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_3",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.3.5286",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "1.0.5"
+        },
+        {
+          "game_code": "ice_scream_united",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "1.0.5"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "android"
+          ],
+          "min_version": "2.1.2995",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "mr_meat_1",
+          "platforms": [
+            "ios"
+          ],
+          "min_version": "2.0.2994",
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "android"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        },
+        {
+          "game_code": "ice_scream_4",
+          "platforms": [
+            "ios"
+          ],
+          "released_at": "2026-12-17T00:00:00Z"
+        }
+      ],
+      "compatible_games": [
+        "ice_scream_1",
+        "ice_scream_2",
+        "ice_scream_3",
+        "mr_meat_1",
+        "evil_nun_1",
+        "ice_scream_4",
+        "mr_meat_2",
+        "evil_nun_2",
+        "ice_scream_8",
+        "angry_king"
+      ]
+    }
+  ]
+}
